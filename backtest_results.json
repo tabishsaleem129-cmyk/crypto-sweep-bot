@@ -1,0 +1,6110 @@
+{
+ "meta": {
+  "start": "2026-11-08",
+  "end": "2026-12-23",
+  "days": 45,
+  "coins": 39
+ },
+ "results": {
+  "Rule only (no trend filter)": {
+   "RR1.5": {
+    "in_sample": {
+     "total": 2034,
+     "wins": 747,
+     "losses": 1287,
+     "breakeven": 0,
+     "win_rate": 36.7,
+     "win_rate_excl_be": 36.7,
+     "avg_planned_rr": 1.5,
+     "avg_win_r": 1.5,
+     "net_r_gross": -166.5,
+     "net_r_after_costs": -579.91,
+     "avg_r_after_costs": -0.285,
+     "profit_factor": 0.63,
+     "max_drawdown_r": 580.92,
+     "by_coin": {
+      "INIT": {
+       "n": 45,
+       "wins": 12,
+       "net_r_after_costs": -20.457,
+       "win_rate": 26.7
+      },
+      "ENA": {
+       "n": 54,
+       "wins": 20,
+       "net_r_after_costs": -12.65,
+       "win_rate": 37.0
+      },
+      "XRP": {
+       "n": 62,
+       "wins": 17,
+       "net_r_after_costs": -36.496,
+       "win_rate": 27.4
+      },
+      "STRK": {
+       "n": 53,
+       "wins": 22,
+       "net_r_after_costs": -8.054,
+       "win_rate": 41.5
+      },
+      "ONDO": {
+       "n": 75,
+       "wins": 29,
+       "net_r_after_costs": -20.112,
+       "win_rate": 38.7
+      },
+      "MIRA": {
+       "n": 65,
+       "wins": 21,
+       "net_r_after_costs": -26.345,
+       "win_rate": 32.3
+      },
+      "MSTRB": {
+       "n": 54,
+       "wins": 20,
+       "net_r_after_costs": -15.096,
+       "win_rate": 37.0
+      },
+      "AAVE": {
+       "n": 67,
+       "wins": 19,
+       "net_r_after_costs": -33.858,
+       "win_rate": 28.4
+      },
+      "MEME": {
+       "n": 32,
+       "wins": 10,
+       "net_r_after_costs": -12.067,
+       "win_rate": 31.2
+      },
+      "MUB": {
+       "n": 65,
+       "wins": 30,
+       "net_r_after_costs": -4.613,
+       "win_rate": 46.2
+      },
+      "HOME": {
+       "n": 55,
+       "wins": 18,
+       "net_r_after_costs": -19.637,
+       "win_rate": 32.7
+      },
+      "WLD": {
+       "n": 64,
+       "wins": 19,
+       "net_r_after_costs": -28.779,
+       "win_rate": 29.7
+      },
+      "UNI": {
+       "n": 63,
+       "wins": 21,
+       "net_r_after_costs": -22.227,
+       "win_rate": 33.3
+      },
+      "PEPE": {
+       "n": 35,
+       "wins": 6,
+       "net_r_after_costs": -23.858,
+       "win_rate": 17.1
+      },
+      "SUI": {
+       "n": 62,
+       "wins": 24,
+       "net_r_after_costs": -16.501,
+       "win_rate": 38.7
+      },
+      "ALGO": {
+       "n": 53,
+       "wins": 19,
+       "net_r_after_costs": -17.161,
+       "win_rate": 35.8
+      },
+      "TAO": {
+       "n": 64,
+       "wins": 20,
+       "net_r_after_costs": -27.155,
+       "win_rate": 31.2
+      },
+      "ZEC": {
+       "n": 54,
+       "wins": 20,
+       "net_r_after_costs": -10.844,
+       "win_rate": 37.0
+      },
+      "SOXLB": {
+       "n": 60,
+       "wins": 33,
+       "net_r_after_costs": 14.329,
+       "win_rate": 55.0
+      },
+      "NEAR": {
+       "n": 70,
+       "wins": 31,
+       "net_r_after_costs": -3.994,
+       "win_rate": 44.3
+      },
+      "ADA": {
+       "n": 54,
+       "wins": 21,
+       "net_r_after_costs": -11.779,
+       "win_rate": 38.9
+      },
+      "SOXSB": {
+       "n": 64,
+       "wins": 32,
+       "net_r_after_costs": 6.351,
+       "win_rate": 50.0
+      },
+      "LINK": {
+       "n": 61,
+       "wins": 20,
+       "net_r_after_costs": -26.173,
+       "win_rate": 32.8
+      },
+      "SOL": {
+       "n": 42,
+       "wins": 15,
+       "net_r_after_costs": -13.303,
+       "win_rate": 35.7
+      },
+      "HYPE": {
+       "n": 59,
+       "wins": 31,
+       "net_r_after_costs": 7.827,
+       "win_rate": 52.5
+      },
+      "PUMP": {
+       "n": 66,
+       "wins": 32,
+       "net_r_after_costs": 3.67,
+       "win_rate": 48.5
+      },
+      "AVAX": {
+       "n": 51,
+       "wins": 17,
+       "net_r_after_costs": -19.786,
+       "win_rate": 33.3
+      },
+      "BMT": {
+       "n": 69,
+       "wins": 29,
+       "net_r_after_costs": -8.849,
+       "win_rate": 42.0
+      },
+      "LTC": {
+       "n": 59,
+       "wins": 19,
+       "net_r_after_costs": -25.64,
+       "win_rate": 32.2
+      },
+      "SNDKB": {
+       "n": 60,
+       "wins": 29,
+       "net_r_after_costs": 1.836,
+       "win_rate": 48.3
+      },
+      "ETH": {
+       "n": 46,
+       "wins": 13,
+       "net_r_after_costs": -23.113,
+       "win_rate": 28.3
+      },
+      "BTC": {
+       "n": 44,
+       "wins": 12,
+       "net_r_after_costs": -26.299,
+       "win_rate": 27.3
+      },
+      "BNB": {
+       "n": 48,
+       "wins": 18,
+       "net_r_after_costs": -16.406,
+       "win_rate": 37.5
+      },
+      "DOGE": {
+       "n": 55,
+       "wins": 15,
+       "net_r_after_costs": -29.815,
+       "win_rate": 27.3
+      },
+      "NVDAB": {
+       "n": 53,
+       "wins": 19,
+       "net_r_after_costs": -16.134,
+       "win_rate": 35.8
+      },
+      "XAUT": {
+       "n": 28,
+       "wins": 8,
+       "net_r_after_costs": -18.716,
+       "win_rate": 28.6
+      },
+      "TRX": {
+       "n": 23,
+       "wins": 6,
+       "net_r_after_costs": -18.013,
+       "win_rate": 26.1
+      }
+     },
+     "by_condition": {
+      "LONG": {
+       "n": 1143,
+       "wins": 367,
+       "net_r_after_costs": -453.95,
+       "win_rate": 32.1
+      },
+      "SHORT": {
+       "n": 891,
+       "wins": 380,
+       "net_r_after_costs": -125.978,
+       "win_rate": 42.6
+      }
+     }
+    },
+    "out_of_sample": {
+     "total": 1036,
+     "wins": 422,
+     "losses": 614,
+     "breakeven": 0,
+     "win_rate": 40.7,
+     "win_rate_excl_be": 40.7,
+     "avg_planned_rr": 1.5,
+     "avg_win_r": 1.5,
+     "net_r_gross": 19.0,
+     "net_r_after_costs": -209.54,
+     "avg_r_after_costs": -0.202,
+     "profit_factor": 0.72,
+     "max_drawdown_r": 210.01,
+     "by_coin": {
+      "AVAX": {
+       "n": 37,
+       "wins": 16,
+       "net_r_after_costs": -7.131,
+       "win_rate": 43.2
+      },
+      "ENA": {
+       "n": 29,
+       "wins": 10,
+       "net_r_after_costs": -8.954,
+       "win_rate": 34.5
+      },
+      "DOGE": {
+       "n": 35,
+       "wins": 13,
+       "net_r_after_costs": -11.405,
+       "win_rate": 37.1
+      },
+      "BMT": {
+       "n": 34,
+       "wins": 10,
+       "net_r_after_costs": -16.447,
+       "win_rate": 29.4
+      },
+      "BTC": {
+       "n": 33,
+       "wins": 8,
+       "net_r_after_costs": -19.705,
+       "win_rate": 24.2
+      },
+      "ETH": {
+       "n": 27,
+       "wins": 10,
+       "net_r_after_costs": -8.068,
+       "win_rate": 37.0
+      },
+      "INIT": {
+       "n": 9,
+       "wins": 1,
+       "net_r_after_costs": -7.647,
+       "win_rate": 11.1
+      },
+      "MIRA": {
+       "n": 30,
+       "wins": 12,
+       "net_r_after_costs": -5.625,
+       "win_rate": 40.0
+      },
+      "AAVE": {
+       "n": 33,
+       "wins": 11,
+       "net_r_after_costs": -13.495,
+       "win_rate": 33.3
+      },
+      "ZEC": {
+       "n": 39,
+       "wins": 15,
+       "net_r_after_costs": -8.457,
+       "win_rate": 38.5
+      },
+      "PEPE": {
+       "n": 18,
+       "wins": 8,
+       "net_r_after_costs": -0.214,
+       "win_rate": 44.4
+      },
+      "SUI": {
+       "n": 28,
+       "wins": 15,
+       "net_r_after_costs": 1.71,
+       "win_rate": 53.6
+      },
+      "SOXLB": {
+       "n": 28,
+       "wins": 14,
+       "net_r_after_costs": 2.066,
+       "win_rate": 50.0
+      },
+      "SOXSB": {
+       "n": 33,
+       "wins": 12,
+       "net_r_after_costs": -9.077,
+       "win_rate": 36.4
+      },
+      "NEAR": {
+       "n": 28,
+       "wins": 12,
+       "net_r_after_costs": -3.729,
+       "win_rate": 42.9
+      },
+      "ADA": {
+       "n": 18,
+       "wins": 10,
+       "net_r_after_costs": 3.45,
+       "win_rate": 55.6
+      },
+      "PUMP": {
+       "n": 33,
+       "wins": 15,
+       "net_r_after_costs": -2.415,
+       "win_rate": 45.5
+      },
+      "ALGO": {
+       "n": 34,
+       "wins": 14,
+       "net_r_after_costs": -3.754,
+       "win_rate": 41.2
+      },
+      "MSTRB": {
+       "n": 38,
+       "wins": 15,
+       "net_r_after_costs": -8.683,
+       "win_rate": 39.5
+      },
+      "SOL": {
+       "n": 34,
+       "wins": 12,
+       "net_r_after_costs": -13.225,
+       "win_rate": 35.3
+      },
+      "LINK": {
+       "n": 37,
+       "wins": 19,
+       "net_r_after_costs": -0.344,
+       "win_rate": 51.4
+      },
+      "UNI": {
+       "n": 42,
+       "wins": 23,
+       "net_r_after_costs": 4.831,
+       "win_rate": 54.8
+      },
+      "HYPE": {
+       "n": 28,
+       "wins": 14,
+       "net_r_after_costs": 1.882,
+       "win_rate": 50.0
+      },
+      "ONDO": {
+       "n": 28,
+       "wins": 12,
+       "net_r_after_costs": -4.529,
+       "win_rate": 42.9
+      },
+      "HOME": {
+       "n": 19,
+       "wins": 4,
+       "net_r_after_costs": -11.599,
+       "win_rate": 21.1
+      },
+      "NVDAB": {
+       "n": 26,
+       "wins": 11,
+       "net_r_after_costs": -6.05,
+       "win_rate": 42.3
+      },
+      "XRP": {
+       "n": 29,
+       "wins": 11,
+       "net_r_after_costs": -10.019,
+       "win_rate": 37.9
+      },
+      "MUB": {
+       "n": 23,
+       "wins": 9,
+       "net_r_after_costs": -6.721,
+       "win_rate": 39.1
+      },
+      "TAO": {
+       "n": 27,
+       "wins": 12,
+       "net_r_after_costs": -2.297,
+       "win_rate": 44.4
+      },
+      "MEME": {
+       "n": 15,
+       "wins": 10,
+       "net_r_after_costs": 8.324,
+       "win_rate": 66.7
+      },
+      "STRK": {
+       "n": 28,
+       "wins": 9,
+       "net_r_after_costs": -9.185,
+       "win_rate": 32.1
+      },
+      "BNB": {
+       "n": 30,
+       "wins": 12,
+       "net_r_after_costs": -8.52,
+       "win_rate": 40.0
+      },
+      "WLD": {
+       "n": 28,
+       "wins": 11,
+       "net_r_after_costs": -5.757,
+       "win_rate": 39.3
+      },
+      "LTC": {
+       "n": 37,
+       "wins": 17,
+       "net_r_after_costs": -2.812,
+       "win_rate": 45.9
+      },
+      "SNDKB": {
+       "n": 25,
+       "wins": 6,
+       "net_r_after_costs": -15.53,
+       "win_rate": 24.0
+      },
+      "XAUT": {
+       "n": 10,
+       "wins": 6,
+       "net_r_after_costs": 0.772,
+       "win_rate": 60.0
+      },
+      "TRX": {
+       "n": 6,
+       "wins": 3,
+       "net_r_after_costs": -1.186,
+       "win_rate": 50.0
+      }
+     },
+     "by_condition": {
+      "LONG": {
+       "n": 582,
+       "wins": 249,
+       "net_r_after_costs": -90.628,
+       "win_rate": 42.8
+      },
+      "SHORT": {
+       "n": 454,
+       "wins": 173,
+       "net_r_after_costs": -118.926,
+       "win_rate": 38.1
+      }
+     }
+    }
+   },
+   "RR2": {
+    "in_sample": {
+     "total": 2033,
+     "wins": 611,
+     "losses": 1422,
+     "breakeven": 0,
+     "win_rate": 30.1,
+     "win_rate_excl_be": 30.1,
+     "avg_planned_rr": 2.0,
+     "avg_win_r": 2.0,
+     "net_r_gross": -200.0,
+     "net_r_after_costs": -613.31,
+     "avg_r_after_costs": -0.302,
+     "profit_factor": 0.64,
+     "max_drawdown_r": 616.07,
+     "by_coin": {
+      "INIT": {
+       "n": 45,
+       "wins": 11,
+       "net_r_after_costs": -17.457,
+       "win_rate": 24.4
+      },
+      "ENA": {
+       "n": 54,
+       "wins": 17,
+       "net_r_after_costs": -11.65,
+       "win_rate": 31.5
+      },
+      "XRP": {
+       "n": 62,
+       "wins": 12,
+       "net_r_after_costs": -42.993,
+       "win_rate": 19.4
+      },
+      "STRK": {
+       "n": 53,
+       "wins": 20,
+       "net_r_after_costs": -3.056,
+       "win_rate": 37.7
+      },
+      "ONDO": {
+       "n": 75,
+       "wins": 20,
+       "net_r_after_costs": -32.608,
+       "win_rate": 26.7
+      },
+      "MIRA": {
+       "n": 65,
+       "wins": 17,
+       "net_r_after_costs": -27.845,
+       "win_rate": 26.2
+      },
+      "MSTRB": {
+       "n": 54,
+       "wins": 17,
+       "net_r_after_costs": -14.096,
+       "win_rate": 31.5
+      },
+      "MEME": {
+       "n": 32,
+       "wins": 6,
+       "net_r_after_costs": -19.066,
+       "win_rate": 18.8
+      },
+      "AAVE": {
+       "n": 67,
+       "wins": 16,
+       "net_r_after_costs": -33.358,
+       "win_rate": 23.9
+      },
+      "MUB": {
+       "n": 65,
+       "wins": 25,
+       "net_r_after_costs": -4.613,
+       "win_rate": 38.5
+      },
+      "HOME": {
+       "n": 55,
+       "wins": 16,
+       "net_r_after_costs": -16.637,
+       "win_rate": 29.1
+      },
+      "WLD": {
+       "n": 64,
+       "wins": 15,
+       "net_r_after_costs": -31.279,
+       "win_rate": 23.4
+      },
+      "PEPE": {
+       "n": 35,
+       "wins": 5,
+       "net_r_after_costs": -23.858,
+       "win_rate": 14.3
+      },
+      "SUI": {
+       "n": 62,
+       "wins": 20,
+       "net_r_after_costs": -16.501,
+       "win_rate": 32.3
+      },
+      "TAO": {
+       "n": 64,
+       "wins": 18,
+       "net_r_after_costs": -23.153,
+       "win_rate": 28.1
+      },
+      "ZEC": {
+       "n": 54,
+       "wins": 18,
+       "net_r_after_costs": -6.845,
+       "win_rate": 33.3
+      },
+      "SOXLB": {
+       "n": 60,
+       "wins": 26,
+       "net_r_after_costs": 9.829,
+       "win_rate": 43.3
+      },
+      "NEAR": {
+       "n": 70,
+       "wins": 28,
+       "net_r_after_costs": 2.506,
+       "win_rate": 40.0
+      },
+      "SOXSB": {
+       "n": 64,
+       "wins": 27,
+       "net_r_after_costs": 7.35,
+       "win_rate": 42.2
+      },
+      "ADA": {
+       "n": 54,
+       "wins": 15,
+       "net_r_after_costs": -19.279,
+       "win_rate": 27.8
+      },
+      "ALGO": {
+       "n": 53,
+       "wins": 17,
+       "net_r_after_costs": -13.662,
+       "win_rate": 32.1
+      },
+      "UNI": {
+       "n": 63,
+       "wins": 16,
+       "net_r_after_costs": -26.728,
+       "win_rate": 25.4
+      },
+      "SOL": {
+       "n": 42,
+       "wins": 12,
+       "net_r_after_costs": -14.803,
+       "win_rate": 28.6
+      },
+      "LINK": {
+       "n": 61,
+       "wins": 17,
+       "net_r_after_costs": -25.173,
+       "win_rate": 27.9
+      },
+      "BMT": {
+       "n": 69,
+       "wins": 24,
+       "net_r_after_costs": -9.349,
+       "win_rate": 34.8
+      },
+      "PUMP": {
+       "n": 66,
+       "wins": 27,
+       "net_r_after_costs": 4.667,
+       "win_rate": 40.9
+      },
+      "AVAX": {
+       "n": 51,
+       "wins": 13,
+       "net_r_after_costs": -23.286,
+       "win_rate": 25.5
+      },
+      "LTC": {
+       "n": 59,
+       "wins": 15,
+       "net_r_after_costs": -28.14,
+       "win_rate": 25.4
+      },
+      "HYPE": {
+       "n": 59,
+       "wins": 21,
+       "net_r_after_costs": -6.675,
+       "win_rate": 35.6
+      },
+      "SNDKB": {
+       "n": 60,
+       "wins": 22,
+       "net_r_after_costs": -4.664,
+       "win_rate": 36.7
+      },
+      "ETH": {
+       "n": 46,
+       "wins": 13,
+       "net_r_after_costs": -16.613,
+       "win_rate": 28.3
+      },
+      "BTC": {
+       "n": 44,
+       "wins": 10,
+       "net_r_after_costs": -26.299,
+       "win_rate": 22.7
+      },
+      "DOGE": {
+       "n": 55,
+       "wins": 12,
+       "net_r_after_costs": -31.315,
+       "win_rate": 21.8
+      },
+      "BNB": {
+       "n": 48,
+       "wins": 13,
+       "net_r_after_costs": -22.407,
+       "win_rate": 27.1
+      },
+      "NVDAB": {
+       "n": 52,
+       "wins": 17,
+       "net_r_after_costs": -11.527,
+       "win_rate": 32.7
+      },
+      "XAUT": {
+       "n": 28,
+       "wins": 7,
+       "net_r_after_costs": -17.716,
+       "win_rate": 25.0
+      },
+      "TRX": {
+       "n": 23,
+       "wins": 6,
+       "net_r_after_costs": -15.013,
+       "win_rate": 26.1
+      }
+     },
+     "by_condition": {
+      "LONG": {
+       "n": 1142,
+       "wins": 273,
+       "net_r_after_costs": -551.342,
+       "win_rate": 23.9
+      },
+      "SHORT": {
+       "n": 891,
+       "wins": 338,
+       "net_r_after_costs": -61.969,
+       "win_rate": 37.9
+      }
+     }
+    },
+    "out_of_sample": {
+     "total": 1036,
+     "wins": 367,
+     "losses": 669,
+     "breakeven": 0,
+     "win_rate": 35.4,
+     "win_rate_excl_be": 35.4,
+     "avg_planned_rr": 2.0,
+     "avg_win_r": 2.0,
+     "net_r_gross": 65.0,
+     "net_r_after_costs": -163.54,
+     "avg_r_after_costs": -0.158,
+     "profit_factor": 0.8,
+     "max_drawdown_r": 167.2,
+     "by_coin": {
+      "AVAX": {
+       "n": 37,
+       "wins": 12,
+       "net_r_after_costs": -11.132,
+       "win_rate": 32.4
+      },
+      "ENA": {
+       "n": 29,
+       "wins": 10,
+       "net_r_after_costs": -3.953,
+       "win_rate": 34.5
+      },
+      "DOGE": {
+       "n": 35,
+       "wins": 13,
+       "net_r_after_costs": -4.903,
+       "win_rate": 37.1
+      },
+      "BMT": {
+       "n": 34,
+       "wins": 9,
+       "net_r_after_costs": -14.443,
+       "win_rate": 26.5
+      },
+      "BTC": {
+       "n": 33,
+       "wins": 8,
+       "net_r_after_costs": -15.705,
+       "win_rate": 24.2
+      },
+      "ETH": {
+       "n": 27,
+       "wins": 9,
+       "net_r_after_costs": -6.068,
+       "win_rate": 33.3
+      },
+      "INIT": {
+       "n": 9,
+       "wins": 1,
+       "net_r_after_costs": -7.147,
+       "win_rate": 11.1
+      },
+      "MIRA": {
+       "n": 30,
+       "wins": 12,
+       "net_r_after_costs": 0.375,
+       "win_rate": 40.0
+      },
+      "AAVE": {
+       "n": 33,
+       "wins": 10,
+       "net_r_after_costs": -10.995,
+       "win_rate": 30.3
+      },
+      "ZEC": {
+       "n": 39,
+       "wins": 14,
+       "net_r_after_costs": -3.957,
+       "win_rate": 35.9
+      },
+      "PEPE": {
+       "n": 18,
+       "wins": 6,
+       "net_r_after_costs": -2.213,
+       "win_rate": 33.3
+      },
+      "SUI": {
+       "n": 28,
+       "wins": 13,
+       "net_r_after_costs": 3.21,
+       "win_rate": 46.4
+      },
+      "SOXLB": {
+       "n": 28,
+       "wins": 10,
+       "net_r_after_costs": -2.934,
+       "win_rate": 35.7
+      },
+      "SOXSB": {
+       "n": 33,
+       "wins": 9,
+       "net_r_after_costs": -12.077,
+       "win_rate": 27.3
+      },
+      "NEAR": {
+       "n": 28,
+       "wins": 8,
+       "net_r_after_costs": -9.729,
+       "win_rate": 28.6
+      },
+      "ALGO": {
+       "n": 34,
+       "wins": 13,
+       "net_r_after_costs": 0.246,
+       "win_rate": 38.2
+      },
+      "MSTRB": {
+       "n": 38,
+       "wins": 13,
+       "net_r_after_costs": -7.183,
+       "win_rate": 34.2
+      },
+      "SOL": {
+       "n": 34,
+       "wins": 11,
+       "net_r_after_costs": -10.225,
+       "win_rate": 32.4
+      },
+      "ADA": {
+       "n": 18,
+       "wins": 9,
+       "net_r_after_costs": 5.45,
+       "win_rate": 50.0
+      },
+      "PUMP": {
+       "n": 33,
+       "wins": 12,
+       "net_r_after_costs": -3.915,
+       "win_rate": 36.4
+      },
+      "UNI": {
+       "n": 42,
+       "wins": 21,
+       "net_r_after_costs": 10.331,
+       "win_rate": 50.0
+      },
+      "HYPE": {
+       "n": 28,
+       "wins": 12,
+       "net_r_after_costs": 2.883,
+       "win_rate": 42.9
+      },
+      "LINK": {
+       "n": 37,
+       "wins": 17,
+       "net_r_after_costs": 3.156,
+       "win_rate": 45.9
+      },
+      "HOME": {
+       "n": 19,
+       "wins": 4,
+       "net_r_after_costs": -9.599,
+       "win_rate": 21.1
+      },
+      "NVDAB": {
+       "n": 26,
+       "wins": 11,
+       "net_r_after_costs": -0.55,
+       "win_rate": 42.3
+      },
+      "ONDO": {
+       "n": 28,
+       "wins": 10,
+       "net_r_after_costs": -4.528,
+       "win_rate": 35.7
+      },
+      "XRP": {
+       "n": 29,
+       "wins": 11,
+       "net_r_after_costs": -4.52,
+       "win_rate": 37.9
+      },
+      "MUB": {
+       "n": 23,
+       "wins": 8,
+       "net_r_after_costs": -5.221,
+       "win_rate": 34.8
+      },
+      "TAO": {
+       "n": 27,
+       "wins": 10,
+       "net_r_after_costs": -2.297,
+       "win_rate": 37.0
+      },
+      "MEME": {
+       "n": 15,
+       "wins": 9,
+       "net_r_after_costs": 10.323,
+       "win_rate": 60.0
+      },
+      "STRK": {
+       "n": 28,
+       "wins": 7,
+       "net_r_after_costs": -10.687,
+       "win_rate": 25.0
+      },
+      "BNB": {
+       "n": 30,
+       "wins": 10,
+       "net_r_after_costs": -8.52,
+       "win_rate": 33.3
+      },
+      "WLD": {
+       "n": 28,
+       "wins": 11,
+       "net_r_after_costs": -0.258,
+       "win_rate": 39.3
+      },
+      "LTC": {
+       "n": 37,
+       "wins": 15,
+       "net_r_after_costs": -0.312,
+       "win_rate": 40.5
+      },
+      "SNDKB": {
+       "n": 25,
+       "wins": 3,
+       "net_r_after_costs": -21.53,
+       "win_rate": 12.0
+      },
+      "XAUT": {
+       "n": 10,
+       "wins": 4,
+       "net_r_after_costs": -2.228,
+       "win_rate": 40.0
+      },
+      "TRX": {
+       "n": 6,
+       "wins": 2,
+       "net_r_after_costs": -2.686,
+       "win_rate": 33.3
+      }
+     },
+     "by_condition": {
+      "LONG": {
+       "n": 582,
+       "wins": 208,
+       "net_r_after_costs": -89.122,
+       "win_rate": 35.7
+      },
+      "SHORT": {
+       "n": 454,
+       "wins": 159,
+       "net_r_after_costs": -74.422,
+       "win_rate": 35.0
+      }
+     }
+    }
+   },
+   "RR3": {
+    "in_sample": {
+     "total": 2029,
+     "wins": 433,
+     "losses": 1596,
+     "breakeven": 0,
+     "win_rate": 21.3,
+     "win_rate_excl_be": 21.3,
+     "avg_planned_rr": 3.0,
+     "avg_win_r": 3.0,
+     "net_r_gross": -297.0,
+     "net_r_after_costs": -709.93,
+     "avg_r_after_costs": -0.35,
+     "profit_factor": 0.63,
+     "max_drawdown_r": 727.74,
+     "by_coin": {
+      "INIT": {
+       "n": 45,
+       "wins": 10,
+       "net_r_after_costs": -10.458,
+       "win_rate": 22.2
+      },
+      "ENA": {
+       "n": 54,
+       "wins": 14,
+       "net_r_after_costs": -6.65,
+       "win_rate": 25.9
+      },
+      "STRK": {
+       "n": 53,
+       "wins": 14,
+       "net_r_after_costs": -7.055,
+       "win_rate": 26.4
+      },
+      "ONDO": {
+       "n": 75,
+       "wins": 13,
+       "net_r_after_costs": -40.609,
+       "win_rate": 17.3
+      },
+      "MIRA": {
+       "n": 65,
+       "wins": 10,
+       "net_r_after_costs": -38.842,
+       "win_rate": 15.4
+      },
+      "XRP": {
+       "n": 62,
+       "wins": 7,
+       "net_r_after_costs": -50.996,
+       "win_rate": 11.3
+      },
+      "MEME": {
+       "n": 32,
+       "wins": 3,
+       "net_r_after_costs": -25.063,
+       "win_rate": 9.4
+      },
+      "MUB": {
+       "n": 65,
+       "wins": 19,
+       "net_r_after_costs": -3.614,
+       "win_rate": 29.2
+      },
+      "WLD": {
+       "n": 64,
+       "wins": 9,
+       "net_r_after_costs": -40.278,
+       "win_rate": 14.1
+      },
+      "AAVE": {
+       "n": 67,
+       "wins": 10,
+       "net_r_after_costs": -41.359,
+       "win_rate": 14.9
+      },
+      "HOME": {
+       "n": 55,
+       "wins": 12,
+       "net_r_after_costs": -16.638,
+       "win_rate": 21.8
+      },
+      "PEPE": {
+       "n": 35,
+       "wins": 3,
+       "net_r_after_costs": -26.858,
+       "win_rate": 8.6
+      },
+      "SUI": {
+       "n": 62,
+       "wins": 13,
+       "net_r_after_costs": -24.501,
+       "win_rate": 21.0
+      },
+      "ZEC": {
+       "n": 54,
+       "wins": 14,
+       "net_r_after_costs": -4.845,
+       "win_rate": 25.9
+      },
+      "SOXLB": {
+       "n": 60,
+       "wins": 19,
+       "net_r_after_costs": 7.829,
+       "win_rate": 31.7
+      },
+      "NEAR": {
+       "n": 70,
+       "wins": 18,
+       "net_r_after_costs": -9.494,
+       "win_rate": 25.7
+      },
+      "TAO": {
+       "n": 64,
+       "wins": 13,
+       "net_r_after_costs": -25.155,
+       "win_rate": 20.3
+      },
+      "SOXSB": {
+       "n": 64,
+       "wins": 20,
+       "net_r_after_costs": 6.353,
+       "win_rate": 31.2
+      },
+      "SOL": {
+       "n": 42,
+       "wins": 10,
+       "net_r_after_costs": -10.803,
+       "win_rate": 23.8
+      },
+      "ALGO": {
+       "n": 52,
+       "wins": 11,
+       "net_r_after_costs": -19.55,
+       "win_rate": 21.2
+      },
+      "UNI": {
+       "n": 63,
+       "wins": 9,
+       "net_r_after_costs": -38.729,
+       "win_rate": 14.3
+      },
+      "LINK": {
+       "n": 61,
+       "wins": 14,
+       "net_r_after_costs": -20.172,
+       "win_rate": 23.0
+      },
+      "PUMP": {
+       "n": 66,
+       "wins": 20,
+       "net_r_after_costs": 3.668,
+       "win_rate": 30.3
+      },
+      "ADA": {
+       "n": 54,
+       "wins": 9,
+       "net_r_after_costs": -28.279,
+       "win_rate": 16.7
+      },
+      "LTC": {
+       "n": 58,
+       "wins": 7,
+       "net_r_after_costs": -44.047,
+       "win_rate": 12.1
+      },
+      "BMT": {
+       "n": 69,
+       "wins": 22,
+       "net_r_after_costs": 6.653,
+       "win_rate": 31.9
+      },
+      "HYPE": {
+       "n": 59,
+       "wins": 14,
+       "net_r_after_costs": -13.671,
+       "win_rate": 23.7
+      },
+      "SNDKB": {
+       "n": 60,
+       "wins": 16,
+       "net_r_after_costs": -6.662,
+       "win_rate": 26.7
+      },
+      "ETH": {
+       "n": 44,
+       "wins": 8,
+       "net_r_after_costs": -21.445,
+       "win_rate": 18.2
+      },
+      "BTC": {
+       "n": 44,
+       "wins": 7,
+       "net_r_after_costs": -28.299,
+       "win_rate": 15.9
+      },
+      "DOGE": {
+       "n": 55,
+       "wins": 8,
+       "net_r_after_costs": -35.315,
+       "win_rate": 14.5
+      },
+      "AVAX": {
+       "n": 51,
+       "wins": 10,
+       "net_r_after_costs": -22.286,
+       "win_rate": 19.6
+      },
+      "BNB": {
+       "n": 48,
+       "wins": 8,
+       "net_r_after_costs": -29.407,
+       "win_rate": 16.7
+      },
+      "MSTRB": {
+       "n": 54,
+       "wins": 11,
+       "net_r_after_costs": -21.097,
+       "win_rate": 20.4
+      },
+      "NVDAB": {
+       "n": 52,
+       "wins": 16,
+       "net_r_after_costs": 1.474,
+       "win_rate": 30.8
+      },
+      "XAUT": {
+       "n": 28,
+       "wins": 6,
+       "net_r_after_costs": -14.716,
+       "win_rate": 21.4
+      },
+      "TRX": {
+       "n": 23,
+       "wins": 6,
+       "net_r_after_costs": -9.014,
+       "win_rate": 26.1
+      }
+     },
+     "by_condition": {
+      "LONG": {
+       "n": 1141,
+       "wins": 168,
+       "net_r_after_costs": -697.257,
+       "win_rate": 14.7
+      },
+      "SHORT": {
+       "n": 888,
+       "wins": 265,
+       "net_r_after_costs": -12.689,
+       "win_rate": 29.8
+      }
+     }
+    },
+    "out_of_sample": {
+     "total": 1022,
+     "wins": 266,
+     "losses": 756,
+     "breakeven": 0,
+     "win_rate": 26.0,
+     "win_rate_excl_be": 26.0,
+     "avg_planned_rr": 3.0,
+     "avg_win_r": 3.0,
+     "net_r_gross": 42.0,
+     "net_r_after_costs": -185.22,
+     "avg_r_after_costs": -0.181,
+     "profit_factor": 0.8,
+     "max_drawdown_r": 211.06,
+     "by_coin": {
+      "AVAX": {
+       "n": 37,
+       "wins": 8,
+       "net_r_after_costs": -15.132,
+       "win_rate": 21.6
+      },
+      "ENA": {
+       "n": 29,
+       "wins": 9,
+       "net_r_after_costs": 2.047,
+       "win_rate": 31.0
+      },
+      "DOGE": {
+       "n": 35,
+       "wins": 8,
+       "net_r_after_costs": -11.905,
+       "win_rate": 22.9
+      },
+      "BMT": {
+       "n": 34,
+       "wins": 8,
+       "net_r_after_costs": -9.449,
+       "win_rate": 23.5
+      },
+      "BTC": {
+       "n": 32,
+       "wins": 5,
+       "net_r_after_costs": -18.589,
+       "win_rate": 15.6
+      },
+      "ETH": {
+       "n": 25,
+       "wins": 6,
+       "net_r_after_costs": -6.869,
+       "win_rate": 24.0
+      },
+      "INIT": {
+       "n": 9,
+       "wins": 0,
+       "net_r_after_costs": -10.148,
+       "win_rate": 0.0
+      },
+      "MIRA": {
+       "n": 30,
+       "wins": 9,
+       "net_r_after_costs": 0.374,
+       "win_rate": 30.0
+      },
+      "AAVE": {
+       "n": 33,
+       "wins": 7,
+       "net_r_after_costs": -12.996,
+       "win_rate": 21.2
+      },
+      "ZEC": {
+       "n": 38,
+       "wins": 11,
+       "net_r_after_costs": -0.882,
+       "win_rate": 28.9
+      },
+      "PEPE": {
+       "n": 17,
+       "wins": 4,
+       "net_r_after_costs": -3.126,
+       "win_rate": 23.5
+      },
+      "SUI": {
+       "n": 27,
+       "wins": 7,
+       "net_r_after_costs": -6.706,
+       "win_rate": 25.9
+      },
+      "SOXLB": {
+       "n": 28,
+       "wins": 8,
+       "net_r_after_costs": -0.938,
+       "win_rate": 28.6
+      },
+      "SOXSB": {
+       "n": 33,
+       "wins": 8,
+       "net_r_after_costs": -7.077,
+       "win_rate": 24.2
+      },
+      "NEAR": {
+       "n": 28,
+       "wins": 8,
+       "net_r_after_costs": -1.729,
+       "win_rate": 28.6
+      },
+      "ALGO": {
+       "n": 34,
+       "wins": 12,
+       "net_r_after_costs": 9.245,
+       "win_rate": 35.3
+      },
+      "MSTRB": {
+       "n": 38,
+       "wins": 11,
+       "net_r_after_costs": -2.182,
+       "win_rate": 28.9
+      },
+      "SOL": {
+       "n": 33,
+       "wins": 9,
+       "net_r_after_costs": -6.086,
+       "win_rate": 27.3
+      },
+      "PUMP": {
+       "n": 33,
+       "wins": 10,
+       "net_r_after_costs": 0.084,
+       "win_rate": 30.3
+      },
+      "HYPE": {
+       "n": 28,
+       "wins": 10,
+       "net_r_after_costs": 6.882,
+       "win_rate": 35.7
+      },
+      "ADA": {
+       "n": 18,
+       "wins": 8,
+       "net_r_after_costs": 10.45,
+       "win_rate": 44.4
+      },
+      "HOME": {
+       "n": 19,
+       "wins": 3,
+       "net_r_after_costs": -9.599,
+       "win_rate": 15.8
+      },
+      "LINK": {
+       "n": 37,
+       "wins": 15,
+       "net_r_after_costs": 12.156,
+       "win_rate": 40.5
+      },
+      "ONDO": {
+       "n": 28,
+       "wins": 8,
+       "net_r_after_costs": -2.527,
+       "win_rate": 28.6
+      },
+      "UNI": {
+       "n": 42,
+       "wins": 16,
+       "net_r_after_costs": 11.332,
+       "win_rate": 38.1
+      },
+      "MUB": {
+       "n": 22,
+       "wins": 4,
+       "net_r_after_costs": -12.132,
+       "win_rate": 18.2
+      },
+      "NVDAB": {
+       "n": 25,
+       "wins": 7,
+       "net_r_after_costs": -4.429,
+       "win_rate": 28.0
+      },
+      "MEME": {
+       "n": 14,
+       "wins": 5,
+       "net_r_after_costs": 4.392,
+       "win_rate": 35.7
+      },
+      "TAO": {
+       "n": 26,
+       "wins": 5,
+       "net_r_after_costs": -11.22,
+       "win_rate": 19.2
+      },
+      "STRK": {
+       "n": 28,
+       "wins": 3,
+       "net_r_after_costs": -19.686,
+       "win_rate": 10.7
+      },
+      "BNB": {
+       "n": 29,
+       "wins": 5,
+       "net_r_after_costs": -17.427,
+       "win_rate": 17.2
+      },
+      "XRP": {
+       "n": 28,
+       "wins": 4,
+       "net_r_after_costs": -20.425,
+       "win_rate": 14.3
+      },
+      "WLD": {
+       "n": 27,
+       "wins": 8,
+       "net_r_after_costs": -0.181,
+       "win_rate": 29.6
+      },
+      "LTC": {
+       "n": 37,
+       "wins": 9,
+       "net_r_after_costs": -9.312,
+       "win_rate": 24.3
+      },
+      "SNDKB": {
+       "n": 25,
+       "wins": 2,
+       "net_r_after_costs": -22.53,
+       "win_rate": 8.0
+      },
+      "XAUT": {
+       "n": 10,
+       "wins": 4,
+       "net_r_after_costs": 1.772,
+       "win_rate": 40.0
+      },
+      "TRX": {
+       "n": 6,
+       "wins": 2,
+       "net_r_after_costs": -0.686,
+       "win_rate": 33.3
+      }
+     },
+     "by_condition": {
+      "LONG": {
+       "n": 575,
+       "wins": 153,
+       "net_r_after_costs": -93.359,
+       "win_rate": 26.6
+      },
+      "SHORT": {
+       "n": 447,
+       "wins": 113,
+       "net_r_after_costs": -91.863,
+       "win_rate": 25.3
+      }
+     }
+    }
+   },
+   "RR1.5 +BE": {
+    "in_sample": {
+     "total": 2037,
+     "wins": 603,
+     "losses": 1087,
+     "breakeven": 347,
+     "win_rate": 29.6,
+     "win_rate_excl_be": 35.7,
+     "avg_planned_rr": 1.5,
+     "avg_win_r": 1.5,
+     "net_r_gross": -182.5,
+     "net_r_after_costs": -596.14,
+     "avg_r_after_costs": -0.293,
+     "profit_factor": 0.57,
+     "max_drawdown_r": 596.17,
+     "by_coin": {
+      "INIT": {
+       "n": 45,
+       "wins": 7,
+       "net_r_after_costs": -22.957,
+       "win_rate": 15.6
+      },
+      "ENA": {
+       "n": 54,
+       "wins": 15,
+       "net_r_after_costs": -18.15,
+       "win_rate": 27.8
+      },
+      "XRP": {
+       "n": 62,
+       "wins": 13,
+       "net_r_after_costs": -35.493,
+       "win_rate": 21.0
+      },
+      "ONDO": {
+       "n": 75,
+       "wins": 26,
+       "net_r_after_costs": -17.61,
+       "win_rate": 34.7
+      },
+      "MUB": {
+       "n": 65,
+       "wins": 27,
+       "net_r_after_costs": -1.111,
+       "win_rate": 41.5
+      },
+      "UNI": {
+       "n": 63,
+       "wins": 18,
+       "net_r_after_costs": -20.728,
+       "win_rate": 28.6
+      },
+      "STRK": {
+       "n": 53,
+       "wins": 20,
+       "net_r_after_costs": -6.054,
+       "win_rate": 37.7
+      },
+      "MIRA": {
+       "n": 65,
+       "wins": 21,
+       "net_r_after_costs": -18.345,
+       "win_rate": 32.3
+      },
+      "MSTRB": {
+       "n": 54,
+       "wins": 13,
+       "net_r_after_costs": -17.596,
+       "win_rate": 24.1
+      },
+      "AAVE": {
+       "n": 67,
+       "wins": 11,
+       "net_r_after_costs": -33.858,
+       "win_rate": 16.4
+      },
+      "MEME": {
+       "n": 33,
+       "wins": 10,
+       "net_r_after_costs": -9.143,
+       "win_rate": 30.3
+      },
+      "HOME": {
+       "n": 55,
+       "wins": 15,
+       "net_r_after_costs": -21.137,
+       "win_rate": 27.3
+      },
+      "WLD": {
+       "n": 64,
+       "wins": 19,
+       "net_r_after_costs": -19.779,
+       "win_rate": 29.7
+      },
+      "PUMP": {
+       "n": 66,
+       "wins": 24,
+       "net_r_after_costs": -4.332,
+       "win_rate": 36.4
+      },
+      "PEPE": {
+       "n": 35,
+       "wins": 4,
+       "net_r_after_costs": -24.858,
+       "win_rate": 11.4
+      },
+      "SUI": {
+       "n": 62,
+       "wins": 20,
+       "net_r_after_costs": -16.501,
+       "win_rate": 32.3
+      },
+      "ALGO": {
+       "n": 53,
+       "wins": 15,
+       "net_r_after_costs": -21.161,
+       "win_rate": 28.3
+      },
+      "TAO": {
+       "n": 64,
+       "wins": 18,
+       "net_r_after_costs": -22.155,
+       "win_rate": 28.1
+      },
+      "ZEC": {
+       "n": 54,
+       "wins": 13,
+       "net_r_after_costs": -14.344,
+       "win_rate": 24.1
+      },
+      "SOXLB": {
+       "n": 60,
+       "wins": 27,
+       "net_r_after_costs": 7.327,
+       "win_rate": 45.0
+      },
+      "NEAR": {
+       "n": 70,
+       "wins": 23,
+       "net_r_after_costs": -6.994,
+       "win_rate": 32.9
+      },
+      "ADA": {
+       "n": 54,
+       "wins": 16,
+       "net_r_after_costs": -8.28,
+       "win_rate": 29.6
+      },
+      "SOXSB": {
+       "n": 64,
+       "wins": 29,
+       "net_r_after_costs": 3.851,
+       "win_rate": 45.3
+      },
+      "LINK": {
+       "n": 61,
+       "wins": 14,
+       "net_r_after_costs": -27.173,
+       "win_rate": 23.0
+      },
+      "BMT": {
+       "n": 69,
+       "wins": 21,
+       "net_r_after_costs": -13.847,
+       "win_rate": 30.4
+      },
+      "AVAX": {
+       "n": 51,
+       "wins": 12,
+       "net_r_after_costs": -24.286,
+       "win_rate": 23.5
+      },
+      "SOL": {
+       "n": 42,
+       "wins": 11,
+       "net_r_after_costs": -16.303,
+       "win_rate": 26.2
+      },
+      "HYPE": {
+       "n": 59,
+       "wins": 26,
+       "net_r_after_costs": 2.327,
+       "win_rate": 44.1
+      },
+      "DOGE": {
+       "n": 55,
+       "wins": 12,
+       "net_r_after_costs": -25.315,
+       "win_rate": 21.8
+      },
+      "LTC": {
+       "n": 59,
+       "wins": 15,
+       "net_r_after_costs": -21.64,
+       "win_rate": 25.4
+      },
+      "SNDKB": {
+       "n": 60,
+       "wins": 24,
+       "net_r_after_costs": -2.663,
+       "win_rate": 40.0
+      },
+      "ETH": {
+       "n": 46,
+       "wins": 11,
+       "net_r_after_costs": -24.113,
+       "win_rate": 23.9
+      },
+      "BTC": {
+       "n": 45,
+       "wins": 9,
+       "net_r_after_costs": -28.871,
+       "win_rate": 20.0
+      },
+      "BNB": {
+       "n": 49,
+       "wins": 16,
+       "net_r_after_costs": -17.48,
+       "win_rate": 32.7
+      },
+      "NVDAB": {
+       "n": 53,
+       "wins": 14,
+       "net_r_after_costs": -18.634,
+       "win_rate": 26.4
+      },
+      "XAUT": {
+       "n": 28,
+       "wins": 8,
+       "net_r_after_costs": -13.716,
+       "win_rate": 28.6
+      },
+      "TRX": {
+       "n": 23,
+       "wins": 6,
+       "net_r_after_costs": -15.013,
+       "win_rate": 26.1
+      }
+     },
+     "by_condition": {
+      "LONG": {
+       "n": 1146,
+       "wins": 297,
+       "net_r_after_costs": -434.176,
+       "win_rate": 25.9
+      },
+      "SHORT": {
+       "n": 891,
+       "wins": 306,
+       "net_r_after_costs": -161.969,
+       "win_rate": 34.3
+      }
+     }
+    },
+    "out_of_sample": {
+     "total": 1037,
+     "wins": 346,
+     "losses": 533,
+     "breakeven": 158,
+     "win_rate": 33.4,
+     "win_rate_excl_be": 39.4,
+     "avg_planned_rr": 1.5,
+     "avg_win_r": 1.5,
+     "net_r_gross": -14.0,
+     "net_r_after_costs": -242.67,
+     "avg_r_after_costs": -0.234,
+     "profit_factor": 0.65,
+     "max_drawdown_r": 242.91,
+     "by_coin": {
+      "AVAX": {
+       "n": 37,
+       "wins": 12,
+       "net_r_after_costs": -12.132,
+       "win_rate": 32.4
+      },
+      "ENA": {
+       "n": 29,
+       "wins": 6,
+       "net_r_after_costs": -12.953,
+       "win_rate": 20.7
+      },
+      "DOGE": {
+       "n": 35,
+       "wins": 11,
+       "net_r_after_costs": -11.405,
+       "win_rate": 31.4
+      },
+      "BMT": {
+       "n": 34,
+       "wins": 10,
+       "net_r_after_costs": -15.449,
+       "win_rate": 29.4
+      },
+      "BTC": {
+       "n": 33,
+       "wins": 8,
+       "net_r_after_costs": -13.704,
+       "win_rate": 24.2
+      },
+      "ETH": {
+       "n": 27,
+       "wins": 9,
+       "net_r_after_costs": -8.567,
+       "win_rate": 33.3
+      },
+      "INIT": {
+       "n": 9,
+       "wins": 1,
+       "net_r_after_costs": -6.647,
+       "win_rate": 11.1
+      },
+      "ALGO": {
+       "n": 34,
+       "wins": 10,
+       "net_r_after_costs": -6.753,
+       "win_rate": 29.4
+      },
+      "MIRA": {
+       "n": 30,
+       "wins": 9,
+       "net_r_after_costs": -8.124,
+       "win_rate": 30.0
+      },
+      "AAVE": {
+       "n": 33,
+       "wins": 10,
+       "net_r_after_costs": -13.996,
+       "win_rate": 30.3
+      },
+      "ZEC": {
+       "n": 39,
+       "wins": 13,
+       "net_r_after_costs": -8.457,
+       "win_rate": 33.3
+      },
+      "PEPE": {
+       "n": 18,
+       "wins": 7,
+       "net_r_after_costs": 2.286,
+       "win_rate": 38.9
+      },
+      "SUI": {
+       "n": 28,
+       "wins": 12,
+       "net_r_after_costs": -0.79,
+       "win_rate": 42.9
+      },
+      "SOXLB": {
+       "n": 28,
+       "wins": 12,
+       "net_r_after_costs": -0.935,
+       "win_rate": 42.9
+      },
+      "SOXSB": {
+       "n": 33,
+       "wins": 10,
+       "net_r_after_costs": -10.077,
+       "win_rate": 30.3
+      },
+      "NEAR": {
+       "n": 28,
+       "wins": 8,
+       "net_r_after_costs": -5.729,
+       "win_rate": 28.6
+      },
+      "ADA": {
+       "n": 19,
+       "wins": 10,
+       "net_r_after_costs": 4.323,
+       "win_rate": 52.6
+      },
+      "PUMP": {
+       "n": 33,
+       "wins": 13,
+       "net_r_after_costs": 0.585,
+       "win_rate": 39.4
+      },
+      "UNI": {
+       "n": 42,
+       "wins": 19,
+       "net_r_after_costs": 1.829,
+       "win_rate": 45.2
+      },
+      "LINK": {
+       "n": 37,
+       "wins": 15,
+       "net_r_after_costs": -4.344,
+       "win_rate": 40.5
+      },
+      "MSTRB": {
+       "n": 38,
+       "wins": 14,
+       "net_r_after_costs": -5.182,
+       "win_rate": 36.8
+      },
+      "SOL": {
+       "n": 34,
+       "wins": 10,
+       "net_r_after_costs": -15.221,
+       "win_rate": 29.4
+      },
+      "HYPE": {
+       "n": 28,
+       "wins": 10,
+       "net_r_after_costs": -3.118,
+       "win_rate": 35.7
+      },
+      "NVDAB": {
+       "n": 26,
+       "wins": 6,
+       "net_r_after_costs": -10.551,
+       "win_rate": 23.1
+      },
+      "ONDO": {
+       "n": 28,
+       "wins": 8,
+       "net_r_after_costs": -7.527,
+       "win_rate": 28.6
+      },
+      "HOME": {
+       "n": 19,
+       "wins": 4,
+       "net_r_after_costs": -10.599,
+       "win_rate": 21.1
+      },
+      "MUB": {
+       "n": 23,
+       "wins": 8,
+       "net_r_after_costs": -6.221,
+       "win_rate": 34.8
+      },
+      "XRP": {
+       "n": 29,
+       "wins": 8,
+       "net_r_after_costs": -11.519,
+       "win_rate": 27.6
+      },
+      "TAO": {
+       "n": 27,
+       "wins": 11,
+       "net_r_after_costs": -1.797,
+       "win_rate": 40.7
+      },
+      "MEME": {
+       "n": 15,
+       "wins": 9,
+       "net_r_after_costs": 6.824,
+       "win_rate": 60.0
+      },
+      "STRK": {
+       "n": 28,
+       "wins": 8,
+       "net_r_after_costs": -7.687,
+       "win_rate": 28.6
+      },
+      "BNB": {
+       "n": 30,
+       "wins": 9,
+       "net_r_after_costs": -9.02,
+       "win_rate": 30.0
+      },
+      "WLD": {
+       "n": 28,
+       "wins": 7,
+       "net_r_after_costs": -11.758,
+       "win_rate": 25.0
+      },
+      "LTC": {
+       "n": 37,
+       "wins": 15,
+       "net_r_after_costs": -2.812,
+       "win_rate": 40.5
+      },
+      "SNDKB": {
+       "n": 25,
+       "wins": 5,
+       "net_r_after_costs": -17.03,
+       "win_rate": 20.0
+      },
+      "XAUT": {
+       "n": 10,
+       "wins": 6,
+       "net_r_after_costs": 2.772,
+       "win_rate": 60.0
+      },
+      "TRX": {
+       "n": 6,
+       "wins": 3,
+       "net_r_after_costs": -1.186,
+       "win_rate": 50.0
+      }
+     },
+     "by_condition": {
+      "LONG": {
+       "n": 583,
+       "wins": 205,
+       "net_r_after_costs": -106.754,
+       "win_rate": 35.2
+      },
+      "SHORT": {
+       "n": 454,
+       "wins": 141,
+       "net_r_after_costs": -135.919,
+       "win_rate": 31.1
+      }
+     }
+    }
+   },
+   "RR2 +BE": {
+    "in_sample": {
+     "total": 2037,
+     "wins": 443,
+     "losses": 1087,
+     "breakeven": 507,
+     "win_rate": 21.7,
+     "win_rate_excl_be": 29.0,
+     "avg_planned_rr": 2.0,
+     "avg_win_r": 2.0,
+     "net_r_gross": -201.0,
+     "net_r_after_costs": -614.64,
+     "avg_r_after_costs": -0.302,
+     "profit_factor": 0.57,
+     "max_drawdown_r": 615.17,
+     "by_coin": {
+      "INIT": {
+       "n": 45,
+       "wins": 5,
+       "net_r_after_costs": -23.457,
+       "win_rate": 11.1
+      },
+      "ENA": {
+       "n": 54,
+       "wins": 11,
+       "net_r_after_costs": -18.65,
+       "win_rate": 20.4
+      },
+      "XRP": {
+       "n": 62,
+       "wins": 7,
+       "net_r_after_costs": -40.993,
+       "win_rate": 11.3
+      },
+      "ONDO": {
+       "n": 75,
+       "wins": 15,
+       "net_r_after_costs": -26.612,
+       "win_rate": 20.0
+      },
+      "MUB": {
+       "n": 65,
+       "wins": 22,
+       "net_r_after_costs": 2.388,
+       "win_rate": 33.8
+      },
+      "UNI": {
+       "n": 63,
+       "wins": 11,
+       "net_r_after_costs": -25.728,
+       "win_rate": 17.5
+      },
+      "STRK": {
+       "n": 53,
+       "wins": 16,
+       "net_r_after_costs": -4.054,
+       "win_rate": 30.2
+      },
+      "MIRA": {
+       "n": 65,
+       "wins": 13,
+       "net_r_after_costs": -23.844,
+       "win_rate": 20.0
+      },
+      "MSTRB": {
+       "n": 54,
+       "wins": 12,
+       "net_r_after_costs": -13.096,
+       "win_rate": 22.2
+      },
+      "MEME": {
+       "n": 33,
+       "wins": 6,
+       "net_r_after_costs": -12.143,
+       "win_rate": 18.2
+      },
+      "AAVE": {
+       "n": 67,
+       "wins": 9,
+       "net_r_after_costs": -32.358,
+       "win_rate": 13.4
+      },
+      "HOME": {
+       "n": 55,
+       "wins": 11,
+       "net_r_after_costs": -21.637,
+       "win_rate": 20.0
+      },
+      "WLD": {
+       "n": 64,
+       "wins": 14,
+       "net_r_after_costs": -20.279,
+       "win_rate": 21.9
+      },
+      "PUMP": {
+       "n": 66,
+       "wins": 18,
+       "net_r_after_costs": -4.332,
+       "win_rate": 27.3
+      },
+      "PEPE": {
+       "n": 35,
+       "wins": 3,
+       "net_r_after_costs": -24.858,
+       "win_rate": 8.6
+      },
+      "SUI": {
+       "n": 62,
+       "wins": 16,
+       "net_r_after_costs": -14.501,
+       "win_rate": 25.8
+      },
+      "TAO": {
+       "n": 64,
+       "wins": 13,
+       "net_r_after_costs": -23.155,
+       "win_rate": 20.3
+      },
+      "ZEC": {
+       "n": 54,
+       "wins": 11,
+       "net_r_after_costs": -11.845,
+       "win_rate": 20.4
+      },
+      "SOXLB": {
+       "n": 60,
+       "wins": 20,
+       "net_r_after_costs": 6.83,
+       "win_rate": 33.3
+      },
+      "NEAR": {
+       "n": 70,
+       "wins": 20,
+       "net_r_after_costs": -1.494,
+       "win_rate": 28.6
+      },
+      "SOXSB": {
+       "n": 64,
+       "wins": 25,
+       "net_r_after_costs": 10.35,
+       "win_rate": 39.1
+      },
+      "BMT": {
+       "n": 69,
+       "wins": 17,
+       "net_r_after_costs": -11.347,
+       "win_rate": 24.6
+      },
+      "ADA": {
+       "n": 54,
+       "wins": 9,
+       "net_r_after_costs": -14.279,
+       "win_rate": 16.7
+      },
+      "ALGO": {
+       "n": 53,
+       "wins": 13,
+       "net_r_after_costs": -17.661,
+       "win_rate": 24.5
+      },
+      "LINK": {
+       "n": 61,
+       "wins": 10,
+       "net_r_after_costs": -28.173,
+       "win_rate": 16.4
+      },
+      "AVAX": {
+       "n": 51,
+       "wins": 8,
+       "net_r_after_costs": -26.284,
+       "win_rate": 15.7
+      },
+      "SOL": {
+       "n": 42,
+       "wins": 8,
+       "net_r_after_costs": -16.802,
+       "win_rate": 19.0
+      },
+      "DOGE": {
+       "n": 55,
+       "wins": 8,
+       "net_r_after_costs": -27.315,
+       "win_rate": 14.5
+      },
+      "LTC": {
+       "n": 59,
+       "wins": 10,
+       "net_r_after_costs": -24.14,
+       "win_rate": 16.9
+      },
+      "HYPE": {
+       "n": 59,
+       "wins": 16,
+       "net_r_after_costs": -4.673,
+       "win_rate": 27.1
+      },
+      "SNDKB": {
+       "n": 60,
+       "wins": 15,
+       "net_r_after_costs": -8.663,
+       "win_rate": 25.0
+      },
+      "ETH": {
+       "n": 46,
+       "wins": 9,
+       "net_r_after_costs": -22.613,
+       "win_rate": 19.6
+      },
+      "BTC": {
+       "n": 45,
+       "wins": 7,
+       "net_r_after_costs": -28.371,
+       "win_rate": 15.6
+      },
+      "BNB": {
+       "n": 49,
+       "wins": 12,
+       "net_r_after_costs": -17.48,
+       "win_rate": 24.5
+      },
+      "NVDAB": {
+       "n": 53,
+       "wins": 11,
+       "net_r_after_costs": -17.634,
+       "win_rate": 20.8
+      },
+      "XAUT": {
+       "n": 28,
+       "wins": 6,
+       "net_r_after_costs": -13.716,
+       "win_rate": 21.4
+      },
+      "TRX": {
+       "n": 23,
+       "wins": 6,
+       "net_r_after_costs": -12.013,
+       "win_rate": 26.1
+      }
+     },
+     "by_condition": {
+      "LONG": {
+       "n": 1146,
+       "wins": 186,
+       "net_r_after_costs": -507.664,
+       "win_rate": 16.2
+      },
+      "SHORT": {
+       "n": 891,
+       "wins": 257,
+       "net_r_after_costs": -106.972,
+       "win_rate": 28.8
+      }
+     }
+    },
+    "out_of_sample": {
+     "total": 1037,
+     "wins": 273,
+     "losses": 533,
+     "breakeven": 231,
+     "win_rate": 26.3,
+     "win_rate_excl_be": 33.9,
+     "avg_planned_rr": 2.0,
+     "avg_win_r": 2.0,
+     "net_r_gross": 13.0,
+     "net_r_after_costs": -215.67,
+     "avg_r_after_costs": -0.208,
+     "profit_factor": 0.69,
+     "max_drawdown_r": 220.44,
+     "by_coin": {
+      "AVAX": {
+       "n": 37,
+       "wins": 8,
+       "net_r_after_costs": -14.132,
+       "win_rate": 21.6
+      },
+      "ENA": {
+       "n": 29,
+       "wins": 4,
+       "net_r_after_costs": -13.952,
+       "win_rate": 13.8
+      },
+      "DOGE": {
+       "n": 35,
+       "wins": 10,
+       "net_r_after_costs": -7.905,
+       "win_rate": 28.6
+      },
+      "BMT": {
+       "n": 34,
+       "wins": 8,
+       "net_r_after_costs": -14.446,
+       "win_rate": 23.5
+      },
+      "BTC": {
+       "n": 33,
+       "wins": 8,
+       "net_r_after_costs": -9.704,
+       "win_rate": 24.2
+      },
+      "ETH": {
+       "n": 27,
+       "wins": 8,
+       "net_r_after_costs": -6.067,
+       "win_rate": 29.6
+      },
+      "INIT": {
+       "n": 9,
+       "wins": 0,
+       "net_r_after_costs": -8.148,
+       "win_rate": 0.0
+      },
+      "ALGO": {
+       "n": 34,
+       "wins": 7,
+       "net_r_after_costs": -7.753,
+       "win_rate": 20.6
+      },
+      "MIRA": {
+       "n": 30,
+       "wins": 9,
+       "net_r_after_costs": -3.625,
+       "win_rate": 30.0
+      },
+      "AAVE": {
+       "n": 33,
+       "wins": 9,
+       "net_r_after_costs": -10.995,
+       "win_rate": 27.3
+      },
+      "ZEC": {
+       "n": 39,
+       "wins": 12,
+       "net_r_after_costs": -3.957,
+       "win_rate": 30.8
+      },
+      "PEPE": {
+       "n": 18,
+       "wins": 5,
+       "net_r_after_costs": 1.786,
+       "win_rate": 27.8
+      },
+      "SUI": {
+       "n": 28,
+       "wins": 9,
+       "net_r_after_costs": -0.79,
+       "win_rate": 32.1
+      },
+      "SOXLB": {
+       "n": 28,
+       "wins": 7,
+       "net_r_after_costs": -4.936,
+       "win_rate": 25.0
+      },
+      "SOXSB": {
+       "n": 33,
+       "wins": 8,
+       "net_r_after_costs": -9.077,
+       "win_rate": 24.2
+      },
+      "NEAR": {
+       "n": 28,
+       "wins": 5,
+       "net_r_after_costs": -7.729,
+       "win_rate": 17.9
+      },
+      "ADA": {
+       "n": 19,
+       "wins": 7,
+       "net_r_after_costs": 3.323,
+       "win_rate": 36.8
+      },
+      "UNI": {
+       "n": 42,
+       "wins": 18,
+       "net_r_after_costs": 9.331,
+       "win_rate": 42.9
+      },
+      "LINK": {
+       "n": 37,
+       "wins": 13,
+       "net_r_after_costs": -0.844,
+       "win_rate": 35.1
+      },
+      "PUMP": {
+       "n": 33,
+       "wins": 9,
+       "net_r_after_costs": -0.915,
+       "win_rate": 27.3
+      },
+      "MSTRB": {
+       "n": 38,
+       "wins": 11,
+       "net_r_after_costs": -4.184,
+       "win_rate": 28.9
+      },
+      "SOL": {
+       "n": 34,
+       "wins": 8,
+       "net_r_after_costs": -14.224,
+       "win_rate": 23.5
+      },
+      "HYPE": {
+       "n": 28,
+       "wins": 7,
+       "net_r_after_costs": -4.118,
+       "win_rate": 25.0
+      },
+      "NVDAB": {
+       "n": 26,
+       "wins": 5,
+       "net_r_after_costs": -9.551,
+       "win_rate": 19.2
+      },
+      "HOME": {
+       "n": 19,
+       "wins": 4,
+       "net_r_after_costs": -8.599,
+       "win_rate": 21.1
+      },
+      "MUB": {
+       "n": 23,
+       "wins": 6,
+       "net_r_after_costs": -6.221,
+       "win_rate": 26.1
+      },
+      "ONDO": {
+       "n": 28,
+       "wins": 5,
+       "net_r_after_costs": -9.529,
+       "win_rate": 17.9
+      },
+      "XRP": {
+       "n": 29,
+       "wins": 7,
+       "net_r_after_costs": -9.519,
+       "win_rate": 24.1
+      },
+      "TAO": {
+       "n": 27,
+       "wins": 8,
+       "net_r_after_costs": -2.297,
+       "win_rate": 29.6
+      },
+      "MEME": {
+       "n": 15,
+       "wins": 8,
+       "net_r_after_costs": 9.324,
+       "win_rate": 53.3
+      },
+      "STRK": {
+       "n": 28,
+       "wins": 6,
+       "net_r_after_costs": -7.688,
+       "win_rate": 21.4
+      },
+      "BNB": {
+       "n": 30,
+       "wins": 8,
+       "net_r_after_costs": -6.52,
+       "win_rate": 26.7
+      },
+      "WLD": {
+       "n": 28,
+       "wins": 6,
+       "net_r_after_costs": -10.258,
+       "win_rate": 21.4
+      },
+      "LTC": {
+       "n": 37,
+       "wins": 13,
+       "net_r_after_costs": 0.688,
+       "win_rate": 35.1
+      },
+      "SNDKB": {
+       "n": 25,
+       "wins": 1,
+       "net_r_after_costs": -22.53,
+       "win_rate": 4.0
+      },
+      "XAUT": {
+       "n": 10,
+       "wins": 4,
+       "net_r_after_costs": 1.772,
+       "win_rate": 40.0
+      },
+      "TRX": {
+       "n": 6,
+       "wins": 2,
+       "net_r_after_costs": -1.686,
+       "win_rate": 33.3
+      }
+     },
+     "by_condition": {
+      "LONG": {
+       "n": 583,
+       "wins": 157,
+       "net_r_after_costs": -100.257,
+       "win_rate": 26.9
+      },
+      "SHORT": {
+       "n": 454,
+       "wins": 116,
+       "net_r_after_costs": -115.412,
+       "win_rate": 25.6
+      }
+     }
+    }
+   },
+   "RR3 +BE": {
+    "in_sample": {
+     "total": 2036,
+     "wins": 285,
+     "losses": 1087,
+     "breakeven": 664,
+     "win_rate": 14.0,
+     "win_rate_excl_be": 20.8,
+     "avg_planned_rr": 3.0,
+     "avg_win_r": 3.0,
+     "net_r_gross": -232.0,
+     "net_r_after_costs": -645.54,
+     "avg_r_after_costs": -0.317,
+     "profit_factor": 0.55,
+     "max_drawdown_r": 647.07,
+     "by_coin": {
+      "INIT": {
+       "n": 45,
+       "wins": 3,
+       "net_r_after_costs": -24.457,
+       "win_rate": 6.7
+      },
+      "ENA": {
+       "n": 54,
+       "wins": 9,
+       "net_r_after_costs": -13.651,
+       "win_rate": 16.7
+      },
+      "XRP": {
+       "n": 62,
+       "wins": 3,
+       "net_r_after_costs": -45.993,
+       "win_rate": 4.8
+      },
+      "ONDO": {
+       "n": 75,
+       "wins": 8,
+       "net_r_after_costs": -32.61,
+       "win_rate": 10.7
+      },
+      "MUB": {
+       "n": 65,
+       "wins": 16,
+       "net_r_after_costs": 6.387,
+       "win_rate": 24.6
+      },
+      "UNI": {
+       "n": 63,
+       "wins": 6,
+       "net_r_after_costs": -29.727,
+       "win_rate": 9.5
+      },
+      "STRK": {
+       "n": 53,
+       "wins": 11,
+       "net_r_after_costs": -3.054,
+       "win_rate": 20.8
+      },
+      "MIRA": {
+       "n": 65,
+       "wins": 7,
+       "net_r_after_costs": -28.844,
+       "win_rate": 10.8
+      },
+      "MEME": {
+       "n": 33,
+       "wins": 3,
+       "net_r_after_costs": -15.143,
+       "win_rate": 9.1
+      },
+      "WLD": {
+       "n": 64,
+       "wins": 8,
+       "net_r_after_costs": -24.279,
+       "win_rate": 12.5
+      },
+      "PUMP": {
+       "n": 66,
+       "wins": 10,
+       "net_r_after_costs": -10.333,
+       "win_rate": 15.2
+      },
+      "AAVE": {
+       "n": 67,
+       "wins": 5,
+       "net_r_after_costs": -35.358,
+       "win_rate": 7.5
+      },
+      "HOME": {
+       "n": 55,
+       "wins": 7,
+       "net_r_after_costs": -22.64,
+       "win_rate": 12.7
+      },
+      "PEPE": {
+       "n": 35,
+       "wins": 2,
+       "net_r_after_costs": -24.858,
+       "win_rate": 5.7
+      },
+      "SUI": {
+       "n": 62,
+       "wins": 10,
+       "net_r_after_costs": -16.501,
+       "win_rate": 16.1
+      },
+      "ZEC": {
+       "n": 54,
+       "wins": 8,
+       "net_r_after_costs": -9.845,
+       "win_rate": 14.8
+      },
+      "SOXLB": {
+       "n": 60,
+       "wins": 15,
+       "net_r_after_costs": 11.829,
+       "win_rate": 25.0
+      },
+      "NEAR": {
+       "n": 70,
+       "wins": 13,
+       "net_r_after_costs": -2.494,
+       "win_rate": 18.6
+      },
+      "TAO": {
+       "n": 64,
+       "wins": 9,
+       "net_r_after_costs": -22.155,
+       "win_rate": 14.1
+      },
+      "SOXSB": {
+       "n": 64,
+       "wins": 18,
+       "net_r_after_costs": 14.35,
+       "win_rate": 28.1
+      },
+      "BMT": {
+       "n": 69,
+       "wins": 12,
+       "net_r_after_costs": -9.348,
+       "win_rate": 17.4
+      },
+      "LINK": {
+       "n": 61,
+       "wins": 8,
+       "net_r_after_costs": -24.173,
+       "win_rate": 13.1
+      },
+      "AVAX": {
+       "n": 51,
+       "wins": 6,
+       "net_r_after_costs": -24.286,
+       "win_rate": 11.8
+      },
+      "SOL": {
+       "n": 42,
+       "wins": 5,
+       "net_r_after_costs": -17.802,
+       "win_rate": 11.9
+      },
+      "ALGO": {
+       "n": 53,
+       "wins": 9,
+       "net_r_after_costs": -16.662,
+       "win_rate": 17.0
+      },
+      "ADA": {
+       "n": 54,
+       "wins": 5,
+       "net_r_after_costs": -17.279,
+       "win_rate": 9.3
+      },
+      "DOGE": {
+       "n": 55,
+       "wins": 4,
+       "net_r_after_costs": -31.315,
+       "win_rate": 7.3
+      },
+      "LTC": {
+       "n": 58,
+       "wins": 4,
+       "net_r_after_costs": -32.047,
+       "win_rate": 6.9
+      },
+      "HYPE": {
+       "n": 59,
+       "wins": 10,
+       "net_r_after_costs": -6.674,
+       "win_rate": 16.9
+      },
+      "SNDKB": {
+       "n": 60,
+       "wins": 11,
+       "net_r_after_costs": -5.662,
+       "win_rate": 18.3
+      },
+      "ETH": {
+       "n": 46,
+       "wins": 7,
+       "net_r_after_costs": -19.613,
+       "win_rate": 15.2
+      },
+      "BTC": {
+       "n": 45,
+       "wins": 4,
+       "net_r_after_costs": -30.371,
+       "win_rate": 8.9
+      },
+      "MSTRB": {
+       "n": 54,
+       "wins": 5,
+       "net_r_after_costs": -22.096,
+       "win_rate": 9.3
+      },
+      "BNB": {
+       "n": 49,
+       "wins": 6,
+       "net_r_after_costs": -23.481,
+       "win_rate": 12.2
+      },
+      "NVDAB": {
+       "n": 53,
+       "wins": 9,
+       "net_r_after_costs": -12.635,
+       "win_rate": 17.0
+      },
+      "XAUT": {
+       "n": 28,
+       "wins": 3,
+       "net_r_after_costs": -16.716,
+       "win_rate": 10.7
+      },
+      "TRX": {
+       "n": 23,
+       "wins": 6,
+       "net_r_after_costs": -6.013,
+       "win_rate": 26.1
+      }
+     },
+     "by_condition": {
+      "LONG": {
+       "n": 1146,
+       "wins": 93,
+       "net_r_after_costs": -600.666,
+       "win_rate": 8.1
+      },
+      "SHORT": {
+       "n": 890,
+       "wins": 192,
+       "net_r_after_costs": -44.879,
+       "win_rate": 21.6
+      }
+     }
+    },
+    "out_of_sample": {
+     "total": 1032,
+     "wins": 185,
+     "losses": 533,
+     "breakeven": 314,
+     "win_rate": 17.9,
+     "win_rate_excl_be": 25.8,
+     "avg_planned_rr": 3.0,
+     "avg_win_r": 3.0,
+     "net_r_gross": 22.0,
+     "net_r_after_costs": -206.13,
+     "avg_r_after_costs": -0.2,
+     "profit_factor": 0.71,
+     "max_drawdown_r": 218.1,
+     "by_coin": {
+      "AVAX": {
+       "n": 37,
+       "wins": 6,
+       "net_r_after_costs": -12.132,
+       "win_rate": 16.2
+      },
+      "ENA": {
+       "n": 29,
+       "wins": 4,
+       "net_r_after_costs": -9.953,
+       "win_rate": 13.8
+      },
+      "DOGE": {
+       "n": 35,
+       "wins": 5,
+       "net_r_after_costs": -12.904,
+       "win_rate": 14.3
+      },
+      "BMT": {
+       "n": 34,
+       "wins": 7,
+       "net_r_after_costs": -9.445,
+       "win_rate": 20.6
+      },
+      "BTC": {
+       "n": 32,
+       "wins": 5,
+       "net_r_after_costs": -10.588,
+       "win_rate": 15.6
+      },
+      "ETH": {
+       "n": 26,
+       "wins": 5,
+       "net_r_after_costs": -6.94,
+       "win_rate": 19.2
+      },
+      "INIT": {
+       "n": 9,
+       "wins": 0,
+       "net_r_after_costs": -8.148,
+       "win_rate": 0.0
+      },
+      "ALGO": {
+       "n": 34,
+       "wins": 7,
+       "net_r_after_costs": -0.754,
+       "win_rate": 20.6
+      },
+      "MIRA": {
+       "n": 30,
+       "wins": 6,
+       "net_r_after_costs": -3.626,
+       "win_rate": 20.0
+      },
+      "AAVE": {
+       "n": 33,
+       "wins": 6,
+       "net_r_after_costs": -10.996,
+       "win_rate": 18.2
+      },
+      "ZEC": {
+       "n": 39,
+       "wins": 8,
+       "net_r_after_costs": -3.957,
+       "win_rate": 20.5
+      },
+      "PEPE": {
+       "n": 18,
+       "wins": 2,
+       "net_r_after_costs": -2.213,
+       "win_rate": 11.1
+      },
+      "SUI": {
+       "n": 28,
+       "wins": 6,
+       "net_r_after_costs": -0.79,
+       "win_rate": 21.4
+      },
+      "SOXLB": {
+       "n": 28,
+       "wins": 5,
+       "net_r_after_costs": -3.936,
+       "win_rate": 17.9
+      },
+      "SOXSB": {
+       "n": 33,
+       "wins": 6,
+       "net_r_after_costs": -7.077,
+       "win_rate": 18.2
+      },
+      "NEAR": {
+       "n": 28,
+       "wins": 5,
+       "net_r_after_costs": -2.729,
+       "win_rate": 17.9
+      },
+      "ADA": {
+       "n": 19,
+       "wins": 5,
+       "net_r_after_costs": 4.323,
+       "win_rate": 26.3
+      },
+      "UNI": {
+       "n": 42,
+       "wins": 12,
+       "net_r_after_costs": 9.331,
+       "win_rate": 28.6
+      },
+      "LINK": {
+       "n": 37,
+       "wins": 12,
+       "net_r_after_costs": 9.156,
+       "win_rate": 32.4
+      },
+      "PUMP": {
+       "n": 33,
+       "wins": 7,
+       "net_r_after_costs": 2.084,
+       "win_rate": 21.2
+      },
+      "MSTRB": {
+       "n": 38,
+       "wins": 9,
+       "net_r_after_costs": 0.818,
+       "win_rate": 23.7
+      },
+      "SOL": {
+       "n": 33,
+       "wins": 6,
+       "net_r_after_costs": -12.084,
+       "win_rate": 18.2
+      },
+      "HYPE": {
+       "n": 28,
+       "wins": 6,
+       "net_r_after_costs": -0.117,
+       "win_rate": 21.4
+      },
+      "NVDAB": {
+       "n": 26,
+       "wins": 4,
+       "net_r_after_costs": -7.55,
+       "win_rate": 15.4
+      },
+      "HOME": {
+       "n": 19,
+       "wins": 3,
+       "net_r_after_costs": -7.599,
+       "win_rate": 15.8
+      },
+      "MUB": {
+       "n": 22,
+       "wins": 2,
+       "net_r_after_costs": -12.132,
+       "win_rate": 9.1
+      },
+      "ONDO": {
+       "n": 28,
+       "wins": 4,
+       "net_r_after_costs": -7.529,
+       "win_rate": 14.3
+      },
+      "XRP": {
+       "n": 29,
+       "wins": 1,
+       "net_r_after_costs": -20.518,
+       "win_rate": 3.4
+      },
+      "TAO": {
+       "n": 27,
+       "wins": 4,
+       "net_r_after_costs": -6.297,
+       "win_rate": 14.8
+      },
+      "MEME": {
+       "n": 14,
+       "wins": 4,
+       "net_r_after_costs": 5.392,
+       "win_rate": 28.6
+      },
+      "STRK": {
+       "n": 28,
+       "wins": 2,
+       "net_r_after_costs": -13.685,
+       "win_rate": 7.1
+      },
+      "BNB": {
+       "n": 30,
+       "wins": 2,
+       "net_r_after_costs": -16.52,
+       "win_rate": 6.7
+      },
+      "WLD": {
+       "n": 28,
+       "wins": 5,
+       "net_r_after_costs": -7.258,
+       "win_rate": 17.9
+      },
+      "LTC": {
+       "n": 37,
+       "wins": 8,
+       "net_r_after_costs": -1.312,
+       "win_rate": 21.6
+      },
+      "SNDKB": {
+       "n": 25,
+       "wins": 1,
+       "net_r_after_costs": -21.53,
+       "win_rate": 4.0
+      },
+      "XAUT": {
+       "n": 10,
+       "wins": 4,
+       "net_r_after_costs": 5.772,
+       "win_rate": 40.0
+      },
+      "TRX": {
+       "n": 6,
+       "wins": 1,
+       "net_r_after_costs": -2.686,
+       "win_rate": 16.7
+      }
+     },
+     "by_condition": {
+      "LONG": {
+       "n": 579,
+       "wins": 107,
+       "net_r_after_costs": -92.774,
+       "win_rate": 18.5
+      },
+      "SHORT": {
+       "n": 453,
+       "wins": 78,
+       "net_r_after_costs": -113.351,
+       "win_rate": 17.2
+      }
+     }
+    }
+   }
+  },
+  "With 4H EMA50 trend filter": {
+   "RR1.5": {
+    "in_sample": {
+     "total": 1088,
+     "wins": 437,
+     "losses": 651,
+     "breakeven": 0,
+     "win_rate": 40.2,
+     "win_rate_excl_be": 40.2,
+     "avg_planned_rr": 1.5,
+     "avg_win_r": 1.5,
+     "net_r_gross": 4.5,
+     "net_r_after_costs": -233.11,
+     "avg_r_after_costs": -0.214,
+     "profit_factor": 0.71,
+     "max_drawdown_r": 241.44,
+     "by_coin": {
+      "ENA": {
+       "n": 29,
+       "wins": 16,
+       "net_r_after_costs": 6.803,
+       "win_rate": 55.2
+      },
+      "XRP": {
+       "n": 38,
+       "wins": 11,
+       "net_r_after_costs": -20.662,
+       "win_rate": 28.9
+      },
+      "MUB": {
+       "n": 34,
+       "wins": 14,
+       "net_r_after_costs": -8.246,
+       "win_rate": 41.2
+      },
+      "AAVE": {
+       "n": 37,
+       "wins": 11,
+       "net_r_after_costs": -18.007,
+       "win_rate": 29.7
+      },
+      "PEPE": {
+       "n": 18,
+       "wins": 7,
+       "net_r_after_costs": -2.645,
+       "win_rate": 38.9
+      },
+      "ALGO": {
+       "n": 33,
+       "wins": 14,
+       "net_r_after_costs": -5.728,
+       "win_rate": 42.4
+      },
+      "ZEC": {
+       "n": 32,
+       "wins": 13,
+       "net_r_after_costs": -3.708,
+       "win_rate": 40.6
+      },
+      "SOXLB": {
+       "n": 33,
+       "wins": 17,
+       "net_r_after_costs": 4.678,
+       "win_rate": 51.5
+      },
+      "NEAR": {
+       "n": 39,
+       "wins": 16,
+       "net_r_after_costs": -6.088,
+       "win_rate": 41.0
+      },
+      "SOXSB": {
+       "n": 37,
+       "wins": 17,
+       "net_r_after_costs": 0.049,
+       "win_rate": 45.9
+      },
+      "ADA": {
+       "n": 31,
+       "wins": 12,
+       "net_r_after_costs": -6.9,
+       "win_rate": 38.7
+      },
+      "TAO": {
+       "n": 33,
+       "wins": 13,
+       "net_r_after_costs": -7.351,
+       "win_rate": 39.4
+      },
+      "AVAX": {
+       "n": 35,
+       "wins": 11,
+       "net_r_after_costs": -16.717,
+       "win_rate": 31.4
+      },
+      "SOL": {
+       "n": 26,
+       "wins": 11,
+       "net_r_after_costs": -5.399,
+       "win_rate": 42.3
+      },
+      "DOGE": {
+       "n": 27,
+       "wins": 11,
+       "net_r_after_costs": -5.835,
+       "win_rate": 40.7
+      },
+      "SUI": {
+       "n": 36,
+       "wins": 14,
+       "net_r_after_costs": -9.815,
+       "win_rate": 38.9
+      },
+      "ONDO": {
+       "n": 34,
+       "wins": 14,
+       "net_r_after_costs": -7.316,
+       "win_rate": 41.2
+      },
+      "HYPE": {
+       "n": 28,
+       "wins": 12,
+       "net_r_after_costs": -3.916,
+       "win_rate": 42.9
+      },
+      "PUMP": {
+       "n": 30,
+       "wins": 16,
+       "net_r_after_costs": 5.234,
+       "win_rate": 53.3
+      },
+      "HOME": {
+       "n": 31,
+       "wins": 7,
+       "net_r_after_costs": -19.002,
+       "win_rate": 22.6
+      },
+      "SNDKB": {
+       "n": 37,
+       "wins": 19,
+       "net_r_after_costs": 2.223,
+       "win_rate": 51.4
+      },
+      "BNB": {
+       "n": 25,
+       "wins": 9,
+       "net_r_after_costs": -9.831,
+       "win_rate": 36.0
+      },
+      "XAUT": {
+       "n": 16,
+       "wins": 9,
+       "net_r_after_costs": -0.745,
+       "win_rate": 56.2
+      },
+      "INIT": {
+       "n": 16,
+       "wins": 5,
+       "net_r_after_costs": -5.307,
+       "win_rate": 31.2
+      },
+      "STRK": {
+       "n": 30,
+       "wins": 16,
+       "net_r_after_costs": 4.459,
+       "win_rate": 53.3
+      },
+      "LINK": {
+       "n": 32,
+       "wins": 10,
+       "net_r_after_costs": -14.806,
+       "win_rate": 31.2
+      },
+      "ETH": {
+       "n": 25,
+       "wins": 9,
+       "net_r_after_costs": -8.268,
+       "win_rate": 36.0
+      },
+      "WLD": {
+       "n": 36,
+       "wins": 14,
+       "net_r_after_costs": -8.472,
+       "win_rate": 38.9
+      },
+      "UNI": {
+       "n": 34,
+       "wins": 12,
+       "net_r_after_costs": -10.195,
+       "win_rate": 35.3
+      },
+      "NVDAB": {
+       "n": 27,
+       "wins": 8,
+       "net_r_after_costs": -12.825,
+       "win_rate": 29.6
+      },
+      "BTC": {
+       "n": 18,
+       "wins": 8,
+       "net_r_after_costs": -2.122,
+       "win_rate": 44.4
+      },
+      "LTC": {
+       "n": 33,
+       "wins": 13,
+       "net_r_after_costs": -10.218,
+       "win_rate": 39.4
+      },
+      "MSTRB": {
+       "n": 27,
+       "wins": 12,
+       "net_r_after_costs": -4.345,
+       "win_rate": 44.4
+      },
+      "MIRA": {
+       "n": 31,
+       "wins": 11,
+       "net_r_after_costs": -9.726,
+       "win_rate": 35.5
+      },
+      "MEME": {
+       "n": 20,
+       "wins": 12,
+       "net_r_after_costs": 6.673,
+       "win_rate": 60.0
+      },
+      "TRX": {
+       "n": 16,
+       "wins": 5,
+       "net_r_after_costs": -10.98,
+       "win_rate": 31.2
+      },
+      "BMT": {
+       "n": 24,
+       "wins": 8,
+       "net_r_after_costs": -8.055,
+       "win_rate": 33.3
+      }
+     },
+     "by_condition": {
+      "SHORT": {
+       "n": 900,
+       "wins": 372,
+       "net_r_after_costs": -169.505,
+       "win_rate": 41.3
+      },
+      "LONG": {
+       "n": 188,
+       "wins": 65,
+       "net_r_after_costs": -63.614,
+       "win_rate": 34.6
+      }
+     }
+    },
+    "out_of_sample": {
+     "total": 576,
+     "wins": 209,
+     "losses": 367,
+     "breakeven": 0,
+     "win_rate": 36.3,
+     "win_rate_excl_be": 36.3,
+     "avg_planned_rr": 1.5,
+     "avg_win_r": 1.5,
+     "net_r_gross": -53.5,
+     "net_r_after_costs": -189.45,
+     "avg_r_after_costs": -0.329,
+     "profit_factor": 0.58,
+     "max_drawdown_r": 189.45,
+     "by_coin": {
+      "BMT": {
+       "n": 16,
+       "wins": 3,
+       "net_r_after_costs": -12.679,
+       "win_rate": 18.8
+      },
+      "HYPE": {
+       "n": 18,
+       "wins": 6,
+       "net_r_after_costs": -6.878,
+       "win_rate": 33.3
+      },
+      "LTC": {
+       "n": 26,
+       "wins": 11,
+       "net_r_after_costs": -4.422,
+       "win_rate": 42.3
+      },
+      "MIRA": {
+       "n": 17,
+       "wins": 7,
+       "net_r_after_costs": -2.106,
+       "win_rate": 41.2
+      },
+      "AAVE": {
+       "n": 21,
+       "wins": 7,
+       "net_r_after_costs": -9.079,
+       "win_rate": 33.3
+      },
+      "ZEC": {
+       "n": 14,
+       "wins": 6,
+       "net_r_after_costs": -1.293,
+       "win_rate": 42.9
+      },
+      "PEPE": {
+       "n": 13,
+       "wins": 5,
+       "net_r_after_costs": -2.163,
+       "win_rate": 38.5
+      },
+      "SUI": {
+       "n": 17,
+       "wins": 5,
+       "net_r_after_costs": -9.66,
+       "win_rate": 29.4
+      },
+      "SOXLB": {
+       "n": 13,
+       "wins": 5,
+       "net_r_after_costs": -3.596,
+       "win_rate": 38.5
+      },
+      "SOXSB": {
+       "n": 16,
+       "wins": 8,
+       "net_r_after_costs": 1.01,
+       "win_rate": 50.0
+      },
+      "NEAR": {
+       "n": 13,
+       "wins": 5,
+       "net_r_after_costs": -2.667,
+       "win_rate": 38.5
+      },
+      "BNB": {
+       "n": 21,
+       "wins": 7,
+       "net_r_after_costs": -10.646,
+       "win_rate": 33.3
+      },
+      "WLD": {
+       "n": 22,
+       "wins": 8,
+       "net_r_after_costs": -6.516,
+       "win_rate": 36.4
+      },
+      "TAO": {
+       "n": 19,
+       "wins": 6,
+       "net_r_after_costs": -8.232,
+       "win_rate": 31.6
+      },
+      "ALGO": {
+       "n": 16,
+       "wins": 5,
+       "net_r_after_costs": -5.961,
+       "win_rate": 31.2
+      },
+      "AVAX": {
+       "n": 21,
+       "wins": 8,
+       "net_r_after_costs": -6.769,
+       "win_rate": 38.1
+      },
+      "MSTRB": {
+       "n": 24,
+       "wins": 6,
+       "net_r_after_costs": -14.906,
+       "win_rate": 25.0
+      },
+      "SOL": {
+       "n": 19,
+       "wins": 4,
+       "net_r_after_costs": -14.827,
+       "win_rate": 21.1
+      },
+      "PUMP": {
+       "n": 19,
+       "wins": 7,
+       "net_r_after_costs": -5.366,
+       "win_rate": 36.8
+      },
+      "LINK": {
+       "n": 20,
+       "wins": 8,
+       "net_r_after_costs": -5.943,
+       "win_rate": 40.0
+      },
+      "ADA": {
+       "n": 18,
+       "wins": 9,
+       "net_r_after_costs": 0.434,
+       "win_rate": 50.0
+      },
+      "BTC": {
+       "n": 15,
+       "wins": 2,
+       "net_r_after_costs": -13.675,
+       "win_rate": 13.3
+      },
+      "ETH": {
+       "n": 18,
+       "wins": 3,
+       "net_r_after_costs": -16.099,
+       "win_rate": 16.7
+      },
+      "NVDAB": {
+       "n": 15,
+       "wins": 6,
+       "net_r_after_costs": -4.151,
+       "win_rate": 40.0
+      },
+      "XAUT": {
+       "n": 7,
+       "wins": 6,
+       "net_r_after_costs": 4.948,
+       "win_rate": 85.7
+      },
+      "UNI": {
+       "n": 19,
+       "wins": 11,
+       "net_r_after_costs": 4.27,
+       "win_rate": 57.9
+      },
+      "XRP": {
+       "n": 11,
+       "wins": 4,
+       "net_r_after_costs": -4.615,
+       "win_rate": 36.4
+      },
+      "ONDO": {
+       "n": 12,
+       "wins": 7,
+       "net_r_after_costs": 2.867,
+       "win_rate": 58.3
+      },
+      "MEME": {
+       "n": 9,
+       "wins": 4,
+       "net_r_after_costs": -0.073,
+       "win_rate": 44.4
+      },
+      "STRK": {
+       "n": 12,
+       "wins": 3,
+       "net_r_after_costs": -5.97,
+       "win_rate": 25.0
+      },
+      "INIT": {
+       "n": 2,
+       "wins": 0,
+       "net_r_after_costs": -2.268,
+       "win_rate": 0.0
+      },
+      "HOME": {
+       "n": 10,
+       "wins": 4,
+       "net_r_after_costs": -1.501,
+       "win_rate": 40.0
+      },
+      "DOGE": {
+       "n": 18,
+       "wins": 8,
+       "net_r_after_costs": -2.219,
+       "win_rate": 44.4
+      },
+      "SNDKB": {
+       "n": 13,
+       "wins": 5,
+       "net_r_after_costs": -4.347,
+       "win_rate": 38.5
+      },
+      "ENA": {
+       "n": 17,
+       "wins": 5,
+       "net_r_after_costs": -7.638,
+       "win_rate": 29.4
+      },
+      "MUB": {
+       "n": 12,
+       "wins": 4,
+       "net_r_after_costs": -4.823,
+       "win_rate": 33.3
+      },
+      "TRX": {
+       "n": 3,
+       "wins": 1,
+       "net_r_after_costs": -1.891,
+       "win_rate": 33.3
+      }
+     },
+     "by_condition": {
+      "SHORT": {
+       "n": 345,
+       "wins": 125,
+       "net_r_after_costs": -116.921,
+       "win_rate": 36.2
+      },
+      "LONG": {
+       "n": 231,
+       "wins": 84,
+       "net_r_after_costs": -72.529,
+       "win_rate": 36.4
+      }
+     }
+    }
+   },
+   "RR2": {
+    "in_sample": {
+     "total": 1088,
+     "wins": 377,
+     "losses": 711,
+     "breakeven": 0,
+     "win_rate": 34.7,
+     "win_rate_excl_be": 34.7,
+     "avg_planned_rr": 2.0,
+     "avg_win_r": 2.0,
+     "net_r_gross": 43.0,
+     "net_r_after_costs": -194.61,
+     "avg_r_after_costs": -0.179,
+     "profit_factor": 0.78,
+     "max_drawdown_r": 247.16,
+     "by_coin": {
+      "ENA": {
+       "n": 29,
+       "wins": 12,
+       "net_r_after_costs": 2.803,
+       "win_rate": 41.4
+      },
+      "XRP": {
+       "n": 38,
+       "wins": 10,
+       "net_r_after_costs": -18.16,
+       "win_rate": 26.3
+      },
+      "MUB": {
+       "n": 34,
+       "wins": 11,
+       "net_r_after_costs": -10.247,
+       "win_rate": 32.4
+      },
+      "AAVE": {
+       "n": 37,
+       "wins": 10,
+       "net_r_after_costs": -15.506,
+       "win_rate": 27.0
+      },
+      "PEPE": {
+       "n": 18,
+       "wins": 6,
+       "net_r_after_costs": -2.145,
+       "win_rate": 33.3
+      },
+      "ZEC": {
+       "n": 32,
+       "wins": 12,
+       "net_r_after_costs": -0.206,
+       "win_rate": 37.5
+      },
+      "SOXLB": {
+       "n": 33,
+       "wins": 14,
+       "net_r_after_costs": 4.178,
+       "win_rate": 42.4
+      },
+      "NEAR": {
+       "n": 39,
+       "wins": 13,
+       "net_r_after_costs": -7.087,
+       "win_rate": 33.3
+      },
+      "SOXSB": {
+       "n": 37,
+       "wins": 14,
+       "net_r_after_costs": -0.451,
+       "win_rate": 37.8
+      },
+      "ADA": {
+       "n": 31,
+       "wins": 10,
+       "net_r_after_costs": -6.9,
+       "win_rate": 32.3
+      },
+      "ALGO": {
+       "n": 33,
+       "wins": 12,
+       "net_r_after_costs": -4.728,
+       "win_rate": 36.4
+      },
+      "TAO": {
+       "n": 33,
+       "wins": 11,
+       "net_r_after_costs": -6.851,
+       "win_rate": 33.3
+      },
+      "AVAX": {
+       "n": 35,
+       "wins": 10,
+       "net_r_after_costs": -14.217,
+       "win_rate": 28.6
+      },
+      "SOL": {
+       "n": 26,
+       "wins": 10,
+       "net_r_after_costs": -2.899,
+       "win_rate": 38.5
+      },
+      "DOGE": {
+       "n": 27,
+       "wins": 8,
+       "net_r_after_costs": -9.334,
+       "win_rate": 29.6
+      },
+      "SUI": {
+       "n": 36,
+       "wins": 12,
+       "net_r_after_costs": -8.816,
+       "win_rate": 33.3
+      },
+      "PUMP": {
+       "n": 30,
+       "wins": 14,
+       "net_r_after_costs": 7.234,
+       "win_rate": 46.7
+      },
+      "HOME": {
+       "n": 31,
+       "wins": 6,
+       "net_r_after_costs": -18.501,
+       "win_rate": 19.4
+      },
+      "HYPE": {
+       "n": 28,
+       "wins": 12,
+       "net_r_after_costs": 2.082,
+       "win_rate": 42.9
+      },
+      "ONDO": {
+       "n": 34,
+       "wins": 12,
+       "net_r_after_costs": -6.316,
+       "win_rate": 35.3
+      },
+      "SNDKB": {
+       "n": 37,
+       "wins": 12,
+       "net_r_after_costs": -9.276,
+       "win_rate": 32.4
+      },
+      "BNB": {
+       "n": 25,
+       "wins": 8,
+       "net_r_after_costs": -8.331,
+       "win_rate": 32.0
+      },
+      "XAUT": {
+       "n": 16,
+       "wins": 8,
+       "net_r_after_costs": 0.755,
+       "win_rate": 50.0
+      },
+      "INIT": {
+       "n": 16,
+       "wins": 5,
+       "net_r_after_costs": -2.807,
+       "win_rate": 31.2
+      },
+      "STRK": {
+       "n": 30,
+       "wins": 15,
+       "net_r_after_costs": 9.457,
+       "win_rate": 50.0
+      },
+      "LINK": {
+       "n": 32,
+       "wins": 9,
+       "net_r_after_costs": -12.808,
+       "win_rate": 28.1
+      },
+      "ETH": {
+       "n": 25,
+       "wins": 9,
+       "net_r_after_costs": -3.768,
+       "win_rate": 36.0
+      },
+      "WLD": {
+       "n": 36,
+       "wins": 13,
+       "net_r_after_costs": -4.472,
+       "win_rate": 36.1
+      },
+      "UNI": {
+       "n": 34,
+       "wins": 12,
+       "net_r_after_costs": -4.197,
+       "win_rate": 35.3
+      },
+      "NVDAB": {
+       "n": 27,
+       "wins": 8,
+       "net_r_after_costs": -8.825,
+       "win_rate": 29.6
+      },
+      "BTC": {
+       "n": 18,
+       "wins": 6,
+       "net_r_after_costs": -4.122,
+       "win_rate": 33.3
+      },
+      "MIRA": {
+       "n": 31,
+       "wins": 9,
+       "net_r_after_costs": -10.226,
+       "win_rate": 29.0
+      },
+      "LTC": {
+       "n": 33,
+       "wins": 11,
+       "net_r_after_costs": -9.718,
+       "win_rate": 33.3
+      },
+      "MEME": {
+       "n": 20,
+       "wins": 9,
+       "net_r_after_costs": 3.673,
+       "win_rate": 45.0
+      },
+      "MSTRB": {
+       "n": 27,
+       "wins": 11,
+       "net_r_after_costs": -1.346,
+       "win_rate": 40.7
+      },
+      "TRX": {
+       "n": 16,
+       "wins": 5,
+       "net_r_after_costs": -8.479,
+       "win_rate": 31.2
+      },
+      "BMT": {
+       "n": 24,
+       "wins": 8,
+       "net_r_after_costs": -4.053,
+       "win_rate": 33.3
+      }
+     },
+     "by_condition": {
+      "SHORT": {
+       "n": 900,
+       "wins": 331,
+       "net_r_after_costs": -106.509,
+       "win_rate": 36.8
+      },
+      "LONG": {
+       "n": 188,
+       "wins": 46,
+       "net_r_after_costs": -88.114,
+       "win_rate": 24.5
+      }
+     }
+    },
+    "out_of_sample": {
+     "total": 576,
+     "wins": 178,
+     "losses": 398,
+     "breakeven": 0,
+     "win_rate": 30.9,
+     "win_rate_excl_be": 30.9,
+     "avg_planned_rr": 2.0,
+     "avg_win_r": 2.0,
+     "net_r_gross": -42.0,
+     "net_r_after_costs": -177.95,
+     "avg_r_after_costs": -0.309,
+     "profit_factor": 0.64,
+     "max_drawdown_r": 177.95,
+     "by_coin": {
+      "BMT": {
+       "n": 16,
+       "wins": 3,
+       "net_r_after_costs": -11.178,
+       "win_rate": 18.8
+      },
+      "HYPE": {
+       "n": 18,
+       "wins": 6,
+       "net_r_after_costs": -3.878,
+       "win_rate": 33.3
+      },
+      "LTC": {
+       "n": 26,
+       "wins": 10,
+       "net_r_after_costs": -1.922,
+       "win_rate": 38.5
+      },
+      "MIRA": {
+       "n": 17,
+       "wins": 7,
+       "net_r_after_costs": 1.394,
+       "win_rate": 41.2
+      },
+      "AAVE": {
+       "n": 21,
+       "wins": 5,
+       "net_r_after_costs": -11.579,
+       "win_rate": 23.8
+      },
+      "ZEC": {
+       "n": 14,
+       "wins": 5,
+       "net_r_after_costs": -1.293,
+       "win_rate": 35.7
+      },
+      "PEPE": {
+       "n": 13,
+       "wins": 2,
+       "net_r_after_costs": -8.663,
+       "win_rate": 15.4
+      },
+      "SUI": {
+       "n": 17,
+       "wins": 4,
+       "net_r_after_costs": -10.16,
+       "win_rate": 23.5
+      },
+      "SOXLB": {
+       "n": 13,
+       "wins": 2,
+       "net_r_after_costs": -10.095,
+       "win_rate": 15.4
+      },
+      "SOXSB": {
+       "n": 16,
+       "wins": 5,
+       "net_r_after_costs": -3.99,
+       "win_rate": 31.2
+      },
+      "NEAR": {
+       "n": 13,
+       "wins": 5,
+       "net_r_after_costs": -0.167,
+       "win_rate": 38.5
+      },
+      "ALGO": {
+       "n": 16,
+       "wins": 4,
+       "net_r_after_costs": -6.462,
+       "win_rate": 25.0
+      },
+      "AVAX": {
+       "n": 21,
+       "wins": 6,
+       "net_r_after_costs": -8.769,
+       "win_rate": 28.6
+      },
+      "WLD": {
+       "n": 22,
+       "wins": 8,
+       "net_r_after_costs": -2.516,
+       "win_rate": 36.4
+      },
+      "MSTRB": {
+       "n": 24,
+       "wins": 6,
+       "net_r_after_costs": -11.906,
+       "win_rate": 25.0
+      },
+      "SOL": {
+       "n": 19,
+       "wins": 4,
+       "net_r_after_costs": -12.828,
+       "win_rate": 21.1
+      },
+      "TAO": {
+       "n": 19,
+       "wins": 3,
+       "net_r_after_costs": -14.233,
+       "win_rate": 15.8
+      },
+      "PUMP": {
+       "n": 19,
+       "wins": 6,
+       "net_r_after_costs": -4.866,
+       "win_rate": 31.6
+      },
+      "LINK": {
+       "n": 20,
+       "wins": 7,
+       "net_r_after_costs": -4.943,
+       "win_rate": 35.0
+      },
+      "ADA": {
+       "n": 18,
+       "wins": 8,
+       "net_r_after_costs": 1.934,
+       "win_rate": 44.4
+      },
+      "BTC": {
+       "n": 15,
+       "wins": 2,
+       "net_r_after_costs": -12.674,
+       "win_rate": 13.3
+      },
+      "BNB": {
+       "n": 21,
+       "wins": 7,
+       "net_r_after_costs": -7.146,
+       "win_rate": 33.3
+      },
+      "ETH": {
+       "n": 18,
+       "wins": 3,
+       "net_r_after_costs": -14.599,
+       "win_rate": 16.7
+      },
+      "NVDAB": {
+       "n": 15,
+       "wins": 6,
+       "net_r_after_costs": -1.151,
+       "win_rate": 40.0
+      },
+      "UNI": {
+       "n": 19,
+       "wins": 11,
+       "net_r_after_costs": 9.769,
+       "win_rate": 57.9
+      },
+      "XRP": {
+       "n": 11,
+       "wins": 4,
+       "net_r_after_costs": -2.615,
+       "win_rate": 36.4
+      },
+      "XAUT": {
+       "n": 7,
+       "wins": 4,
+       "net_r_after_costs": 1.949,
+       "win_rate": 57.1
+      },
+      "STRK": {
+       "n": 12,
+       "wins": 1,
+       "net_r_after_costs": -10.469,
+       "win_rate": 8.3
+      },
+      "MEME": {
+       "n": 9,
+       "wins": 4,
+       "net_r_after_costs": 1.927,
+       "win_rate": 44.4
+      },
+      "ONDO": {
+       "n": 12,
+       "wins": 6,
+       "net_r_after_costs": 3.367,
+       "win_rate": 50.0
+      },
+      "INIT": {
+       "n": 2,
+       "wins": 0,
+       "net_r_after_costs": -2.268,
+       "win_rate": 0.0
+      },
+      "HOME": {
+       "n": 10,
+       "wins": 4,
+       "net_r_after_costs": 0.499,
+       "win_rate": 40.0
+      },
+      "DOGE": {
+       "n": 18,
+       "wins": 8,
+       "net_r_after_costs": 1.781,
+       "win_rate": 44.4
+      },
+      "SNDKB": {
+       "n": 13,
+       "wins": 2,
+       "net_r_after_costs": -10.848,
+       "win_rate": 15.4
+      },
+      "ENA": {
+       "n": 17,
+       "wins": 5,
+       "net_r_after_costs": -5.14,
+       "win_rate": 29.4
+      },
+      "MUB": {
+       "n": 12,
+       "wins": 4,
+       "net_r_after_costs": -2.823,
+       "win_rate": 33.3
+      },
+      "TRX": {
+       "n": 3,
+       "wins": 1,
+       "net_r_after_costs": -1.391,
+       "win_rate": 33.3
+      }
+     },
+     "by_condition": {
+      "SHORT": {
+       "n": 345,
+       "wins": 115,
+       "net_r_after_costs": -84.421,
+       "win_rate": 33.3
+      },
+      "LONG": {
+       "n": 231,
+       "wins": 63,
+       "net_r_after_costs": -93.528,
+       "win_rate": 27.3
+      }
+     }
+    }
+   },
+   "RR3": {
+    "in_sample": {
+     "total": 1085,
+     "wins": 288,
+     "losses": 797,
+     "breakeven": 0,
+     "win_rate": 26.5,
+     "win_rate_excl_be": 26.5,
+     "avg_planned_rr": 3.0,
+     "avg_win_r": 3.0,
+     "net_r_gross": 67.0,
+     "net_r_after_costs": -170.26,
+     "avg_r_after_costs": -0.157,
+     "profit_factor": 0.82,
+     "max_drawdown_r": 308.64,
+     "by_coin": {
+      "ENA": {
+       "n": 29,
+       "wins": 10,
+       "net_r_after_costs": 6.803,
+       "win_rate": 34.5
+      },
+      "XRP": {
+       "n": 38,
+       "wins": 7,
+       "net_r_after_costs": -20.16,
+       "win_rate": 18.4
+      },
+      "MUB": {
+       "n": 34,
+       "wins": 8,
+       "net_r_after_costs": -11.245,
+       "win_rate": 23.5
+      },
+      "AAVE": {
+       "n": 37,
+       "wins": 7,
+       "net_r_after_costs": -17.507,
+       "win_rate": 18.9
+      },
+      "PEPE": {
+       "n": 18,
+       "wins": 4,
+       "net_r_after_costs": -4.145,
+       "win_rate": 22.2
+      },
+      "ZEC": {
+       "n": 32,
+       "wins": 11,
+       "net_r_after_costs": 7.793,
+       "win_rate": 34.4
+      },
+      "SOXLB": {
+       "n": 33,
+       "wins": 9,
+       "net_r_after_costs": -1.824,
+       "win_rate": 27.3
+      },
+      "NEAR": {
+       "n": 39,
+       "wins": 8,
+       "net_r_after_costs": -14.087,
+       "win_rate": 20.5
+      },
+      "SOXSB": {
+       "n": 37,
+       "wins": 11,
+       "net_r_after_costs": 1.549,
+       "win_rate": 29.7
+      },
+      "ADA": {
+       "n": 31,
+       "wins": 8,
+       "net_r_after_costs": -4.899,
+       "win_rate": 25.8
+      },
+      "TAO": {
+       "n": 33,
+       "wins": 8,
+       "net_r_after_costs": -7.851,
+       "win_rate": 24.2
+      },
+      "AVAX": {
+       "n": 35,
+       "wins": 9,
+       "net_r_after_costs": -8.217,
+       "win_rate": 25.7
+      },
+      "SOL": {
+       "n": 26,
+       "wins": 9,
+       "net_r_after_costs": 3.099,
+       "win_rate": 34.6
+      },
+      "DOGE": {
+       "n": 27,
+       "wins": 8,
+       "net_r_after_costs": -1.334,
+       "win_rate": 29.6
+      },
+      "SUI": {
+       "n": 36,
+       "wins": 8,
+       "net_r_after_costs": -12.816,
+       "win_rate": 22.2
+      },
+      "ALGO": {
+       "n": 32,
+       "wins": 8,
+       "net_r_after_costs": -7.617,
+       "win_rate": 25.0
+      },
+      "PUMP": {
+       "n": 30,
+       "wins": 12,
+       "net_r_after_costs": 13.234,
+       "win_rate": 40.0
+      },
+      "HOME": {
+       "n": 31,
+       "wins": 4,
+       "net_r_after_costs": -20.502,
+       "win_rate": 12.9
+      },
+      "HYPE": {
+       "n": 28,
+       "wins": 9,
+       "net_r_after_costs": 2.084,
+       "win_rate": 32.1
+      },
+      "SNDKB": {
+       "n": 37,
+       "wins": 10,
+       "net_r_after_costs": -5.276,
+       "win_rate": 27.0
+      },
+      "ONDO": {
+       "n": 34,
+       "wins": 10,
+       "net_r_after_costs": -2.315,
+       "win_rate": 29.4
+      },
+      "BNB": {
+       "n": 25,
+       "wins": 6,
+       "net_r_after_costs": -8.331,
+       "win_rate": 24.0
+      },
+      "XAUT": {
+       "n": 16,
+       "wins": 7,
+       "net_r_after_costs": 4.755,
+       "win_rate": 43.8
+      },
+      "INIT": {
+       "n": 16,
+       "wins": 4,
+       "net_r_after_costs": -1.807,
+       "win_rate": 25.0
+      },
+      "STRK": {
+       "n": 30,
+       "wins": 12,
+       "net_r_after_costs": 12.457,
+       "win_rate": 40.0
+      },
+      "LINK": {
+       "n": 32,
+       "wins": 8,
+       "net_r_after_costs": -7.808,
+       "win_rate": 25.0
+      },
+      "ETH": {
+       "n": 24,
+       "wins": 7,
+       "net_r_after_costs": -1.686,
+       "win_rate": 29.2
+      },
+      "WLD": {
+       "n": 36,
+       "wins": 9,
+       "net_r_after_costs": -7.472,
+       "win_rate": 25.0
+      },
+      "UNI": {
+       "n": 34,
+       "wins": 7,
+       "net_r_after_costs": -12.195,
+       "win_rate": 20.6
+      },
+      "NVDAB": {
+       "n": 27,
+       "wins": 7,
+       "net_r_after_costs": -4.825,
+       "win_rate": 25.9
+      },
+      "MIRA": {
+       "n": 31,
+       "wins": 5,
+       "net_r_after_costs": -17.227,
+       "win_rate": 16.1
+      },
+      "BTC": {
+       "n": 17,
+       "wins": 5,
+       "net_r_after_costs": -0.971,
+       "win_rate": 29.4
+      },
+      "LTC": {
+       "n": 33,
+       "wins": 7,
+       "net_r_after_costs": -14.718,
+       "win_rate": 21.2
+      },
+      "MSTRB": {
+       "n": 27,
+       "wins": 9,
+       "net_r_after_costs": 1.656,
+       "win_rate": 33.3
+      },
+      "MEME": {
+       "n": 20,
+       "wins": 5,
+       "net_r_after_costs": -3.328,
+       "win_rate": 25.0
+      },
+      "TRX": {
+       "n": 16,
+       "wins": 5,
+       "net_r_after_costs": -3.479,
+       "win_rate": 31.2
+      },
+      "BMT": {
+       "n": 24,
+       "wins": 7,
+       "net_r_after_costs": -0.054,
+       "win_rate": 29.2
+      }
+     },
+     "by_condition": {
+      "SHORT": {
+       "n": 897,
+       "wins": 260,
+       "net_r_after_costs": -56.16,
+       "win_rate": 29.0
+      },
+      "LONG": {
+       "n": 188,
+       "wins": 28,
+       "net_r_after_costs": -114.109,
+       "win_rate": 14.9
+      }
+     }
+    },
+    "out_of_sample": {
+     "total": 573,
+     "wins": 130,
+     "losses": 443,
+     "breakeven": 0,
+     "win_rate": 22.7,
+     "win_rate_excl_be": 22.7,
+     "avg_planned_rr": 3.0,
+     "avg_win_r": 3.0,
+     "net_r_gross": -53.0,
+     "net_r_after_costs": -188.71,
+     "avg_r_after_costs": -0.329,
+     "profit_factor": 0.65,
+     "max_drawdown_r": 189.4,
+     "by_coin": {
+      "BMT": {
+       "n": 16,
+       "wins": 2,
+       "net_r_after_costs": -12.178,
+       "win_rate": 12.5
+      },
+      "HYPE": {
+       "n": 18,
+       "wins": 4,
+       "net_r_after_costs": -5.878,
+       "win_rate": 22.2
+      },
+      "LTC": {
+       "n": 26,
+       "wins": 6,
+       "net_r_after_costs": -7.922,
+       "win_rate": 23.1
+      },
+      "MIRA": {
+       "n": 17,
+       "wins": 3,
+       "net_r_after_costs": -7.607,
+       "win_rate": 17.6
+      },
+      "AAVE": {
+       "n": 21,
+       "wins": 5,
+       "net_r_after_costs": -6.579,
+       "win_rate": 23.8
+      },
+      "ZEC": {
+       "n": 14,
+       "wins": 4,
+       "net_r_after_costs": -0.293,
+       "win_rate": 28.6
+      },
+      "PEPE": {
+       "n": 13,
+       "wins": 1,
+       "net_r_after_costs": -10.663,
+       "win_rate": 7.7
+      },
+      "SUI": {
+       "n": 17,
+       "wins": 3,
+       "net_r_after_costs": -10.16,
+       "win_rate": 17.6
+      },
+      "SOXLB": {
+       "n": 13,
+       "wins": 2,
+       "net_r_after_costs": -8.095,
+       "win_rate": 15.4
+      },
+      "SOXSB": {
+       "n": 16,
+       "wins": 4,
+       "net_r_after_costs": -2.99,
+       "win_rate": 25.0
+      },
+      "NEAR": {
+       "n": 13,
+       "wins": 5,
+       "net_r_after_costs": 4.834,
+       "win_rate": 38.5
+      },
+      "ALGO": {
+       "n": 16,
+       "wins": 4,
+       "net_r_after_costs": -2.461,
+       "win_rate": 25.0
+      },
+      "MSTRB": {
+       "n": 24,
+       "wins": 6,
+       "net_r_after_costs": -5.906,
+       "win_rate": 25.0
+      },
+      "AVAX": {
+       "n": 21,
+       "wins": 2,
+       "net_r_after_costs": -18.768,
+       "win_rate": 9.5
+      },
+      "SOL": {
+       "n": 19,
+       "wins": 3,
+       "net_r_after_costs": -12.828,
+       "win_rate": 15.8
+      },
+      "TAO": {
+       "n": 18,
+       "wins": 0,
+       "net_r_after_costs": -22.156,
+       "win_rate": 0.0
+      },
+      "PUMP": {
+       "n": 19,
+       "wins": 4,
+       "net_r_after_costs": -6.866,
+       "win_rate": 21.1
+      },
+      "LINK": {
+       "n": 20,
+       "wins": 6,
+       "net_r_after_costs": -1.943,
+       "win_rate": 30.0
+      },
+      "ADA": {
+       "n": 18,
+       "wins": 8,
+       "net_r_after_costs": 9.934,
+       "win_rate": 44.4
+      },
+      "BTC": {
+       "n": 15,
+       "wins": 2,
+       "net_r_after_costs": -10.675,
+       "win_rate": 13.3
+      },
+      "ETH": {
+       "n": 18,
+       "wins": 2,
+       "net_r_after_costs": -15.599,
+       "win_rate": 11.1
+      },
+      "BNB": {
+       "n": 21,
+       "wins": 5,
+       "net_r_after_costs": -8.146,
+       "win_rate": 23.8
+      },
+      "WLD": {
+       "n": 21,
+       "wins": 4,
+       "net_r_after_costs": -9.441,
+       "win_rate": 19.0
+      },
+      "UNI": {
+       "n": 19,
+       "wins": 8,
+       "net_r_after_costs": 8.771,
+       "win_rate": 42.1
+      },
+      "NVDAB": {
+       "n": 15,
+       "wins": 5,
+       "net_r_after_costs": 0.849,
+       "win_rate": 33.3
+      },
+      "XAUT": {
+       "n": 7,
+       "wins": 4,
+       "net_r_after_costs": 5.949,
+       "win_rate": 57.1
+      },
+      "STRK": {
+       "n": 12,
+       "wins": 0,
+       "net_r_after_costs": -13.47,
+       "win_rate": 0.0
+      },
+      "XRP": {
+       "n": 11,
+       "wins": 1,
+       "net_r_after_costs": -10.615,
+       "win_rate": 9.1
+      },
+      "ONDO": {
+       "n": 12,
+       "wins": 5,
+       "net_r_after_costs": 5.368,
+       "win_rate": 41.7
+      },
+      "INIT": {
+       "n": 2,
+       "wins": 0,
+       "net_r_after_costs": -2.268,
+       "win_rate": 0.0
+      },
+      "HOME": {
+       "n": 10,
+       "wins": 4,
+       "net_r_after_costs": 4.5,
+       "win_rate": 40.0
+      },
+      "DOGE": {
+       "n": 18,
+       "wins": 5,
+       "net_r_after_costs": -2.218,
+       "win_rate": 27.8
+      },
+      "MEME": {
+       "n": 9,
+       "wins": 4,
+       "net_r_after_costs": 5.927,
+       "win_rate": 44.4
+      },
+      "SNDKB": {
+       "n": 13,
+       "wins": 2,
+       "net_r_after_costs": -8.849,
+       "win_rate": 15.4
+      },
+      "ENA": {
+       "n": 17,
+       "wins": 4,
+       "net_r_after_costs": -4.14,
+       "win_rate": 23.5
+      },
+      "MUB": {
+       "n": 11,
+       "wins": 2,
+       "net_r_after_costs": -5.734,
+       "win_rate": 18.2
+      },
+      "TRX": {
+       "n": 3,
+       "wins": 1,
+       "net_r_after_costs": -0.391,
+       "win_rate": 33.3
+      }
+     },
+     "by_condition": {
+      "SHORT": {
+       "n": 343,
+       "wins": 85,
+       "net_r_after_costs": -87.27,
+       "win_rate": 24.8
+      },
+      "LONG": {
+       "n": 230,
+       "wins": 45,
+       "net_r_after_costs": -101.442,
+       "win_rate": 19.6
+      }
+     }
+    }
+   },
+   "RR1.5 +BE": {
+    "in_sample": {
+     "total": 1088,
+     "wins": 356,
+     "losses": 559,
+     "breakeven": 173,
+     "win_rate": 32.7,
+     "win_rate_excl_be": 38.9,
+     "avg_planned_rr": 1.5,
+     "avg_win_r": 1.5,
+     "net_r_gross": -25.0,
+     "net_r_after_costs": -262.61,
+     "avg_r_after_costs": -0.241,
+     "profit_factor": 0.64,
+     "max_drawdown_r": 266.56,
+     "by_coin": {
+      "ENA": {
+       "n": 29,
+       "wins": 12,
+       "net_r_after_costs": 1.801,
+       "win_rate": 41.4
+      },
+      "XRP": {
+       "n": 38,
+       "wins": 8,
+       "net_r_after_costs": -21.16,
+       "win_rate": 21.1
+      },
+      "MUB": {
+       "n": 34,
+       "wins": 12,
+       "net_r_after_costs": -8.246,
+       "win_rate": 35.3
+      },
+      "AAVE": {
+       "n": 37,
+       "wins": 8,
+       "net_r_after_costs": -16.507,
+       "win_rate": 21.6
+      },
+      "PEPE": {
+       "n": 18,
+       "wins": 5,
+       "net_r_after_costs": -5.645,
+       "win_rate": 27.8
+      },
+      "ALGO": {
+       "n": 33,
+       "wins": 12,
+       "net_r_after_costs": -8.728,
+       "win_rate": 36.4
+      },
+      "ZEC": {
+       "n": 32,
+       "wins": 10,
+       "net_r_after_costs": -2.207,
+       "win_rate": 31.2
+      },
+      "SOXLB": {
+       "n": 33,
+       "wins": 15,
+       "net_r_after_costs": 2.675,
+       "win_rate": 45.5
+      },
+      "NEAR": {
+       "n": 39,
+       "wins": 12,
+       "net_r_after_costs": -10.088,
+       "win_rate": 30.8
+      },
+      "SOXSB": {
+       "n": 37,
+       "wins": 17,
+       "net_r_after_costs": 2.049,
+       "win_rate": 45.9
+      },
+      "ADA": {
+       "n": 31,
+       "wins": 8,
+       "net_r_after_costs": -7.9,
+       "win_rate": 25.8
+      },
+      "SUI": {
+       "n": 36,
+       "wins": 11,
+       "net_r_after_costs": -10.315,
+       "win_rate": 30.6
+      },
+      "TAO": {
+       "n": 33,
+       "wins": 11,
+       "net_r_after_costs": -8.351,
+       "win_rate": 33.3
+      },
+      "AVAX": {
+       "n": 35,
+       "wins": 9,
+       "net_r_after_costs": -17.717,
+       "win_rate": 25.7
+      },
+      "SOL": {
+       "n": 26,
+       "wins": 8,
+       "net_r_after_costs": -7.899,
+       "win_rate": 30.8
+      },
+      "DOGE": {
+       "n": 27,
+       "wins": 7,
+       "net_r_after_costs": -9.834,
+       "win_rate": 25.9
+      },
+      "ONDO": {
+       "n": 34,
+       "wins": 12,
+       "net_r_after_costs": -8.315,
+       "win_rate": 35.3
+      },
+      "HYPE": {
+       "n": 28,
+       "wins": 8,
+       "net_r_after_costs": -8.917,
+       "win_rate": 28.6
+      },
+      "PUMP": {
+       "n": 30,
+       "wins": 11,
+       "net_r_after_costs": -1.266,
+       "win_rate": 36.7
+      },
+      "HOME": {
+       "n": 31,
+       "wins": 7,
+       "net_r_after_costs": -16.001,
+       "win_rate": 22.6
+      },
+      "SNDKB": {
+       "n": 37,
+       "wins": 15,
+       "net_r_after_costs": -2.776,
+       "win_rate": 40.5
+      },
+      "BNB": {
+       "n": 25,
+       "wins": 7,
+       "net_r_after_costs": -10.831,
+       "win_rate": 28.0
+      },
+      "XAUT": {
+       "n": 16,
+       "wins": 9,
+       "net_r_after_costs": 0.255,
+       "win_rate": 56.2
+      },
+      "INIT": {
+       "n": 16,
+       "wins": 3,
+       "net_r_after_costs": -5.307,
+       "win_rate": 18.8
+      },
+      "STRK": {
+       "n": 30,
+       "wins": 14,
+       "net_r_after_costs": 4.459,
+       "win_rate": 46.7
+      },
+      "LINK": {
+       "n": 32,
+       "wins": 7,
+       "net_r_after_costs": -15.306,
+       "win_rate": 21.9
+      },
+      "ETH": {
+       "n": 25,
+       "wins": 8,
+       "net_r_after_costs": -7.768,
+       "win_rate": 32.0
+      },
+      "WLD": {
+       "n": 36,
+       "wins": 14,
+       "net_r_after_costs": -4.472,
+       "win_rate": 38.9
+      },
+      "UNI": {
+       "n": 34,
+       "wins": 12,
+       "net_r_after_costs": -8.195,
+       "win_rate": 35.3
+      },
+      "NVDAB": {
+       "n": 27,
+       "wins": 4,
+       "net_r_after_costs": -14.825,
+       "win_rate": 14.8
+      },
+      "LTC": {
+       "n": 33,
+       "wins": 11,
+       "net_r_after_costs": -9.218,
+       "win_rate": 33.3
+      },
+      "BTC": {
+       "n": 18,
+       "wins": 6,
+       "net_r_after_costs": -5.121,
+       "win_rate": 33.3
+      },
+      "MSTRB": {
+       "n": 27,
+       "wins": 9,
+       "net_r_after_costs": -7.842,
+       "win_rate": 33.3
+      },
+      "MIRA": {
+       "n": 31,
+       "wins": 11,
+       "net_r_after_costs": -4.726,
+       "win_rate": 35.5
+      },
+      "MEME": {
+       "n": 20,
+       "wins": 11,
+       "net_r_after_costs": 6.173,
+       "win_rate": 55.0
+      },
+      "TRX": {
+       "n": 16,
+       "wins": 5,
+       "net_r_after_costs": -8.979,
+       "win_rate": 31.2
+      },
+      "BMT": {
+       "n": 24,
+       "wins": 7,
+       "net_r_after_costs": -5.553,
+       "win_rate": 29.2
+      }
+     },
+     "by_condition": {
+      "SHORT": {
+       "n": 900,
+       "wins": 305,
+       "net_r_after_costs": -201.002,
+       "win_rate": 33.9
+      },
+      "LONG": {
+       "n": 188,
+       "wins": 51,
+       "net_r_after_costs": -61.612,
+       "win_rate": 27.1
+      }
+     }
+    },
+    "out_of_sample": {
+     "total": 576,
+     "wins": 174,
+     "losses": 332,
+     "breakeven": 70,
+     "win_rate": 30.2,
+     "win_rate_excl_be": 34.4,
+     "avg_planned_rr": 1.5,
+     "avg_win_r": 1.5,
+     "net_r_gross": -71.0,
+     "net_r_after_costs": -206.95,
+     "avg_r_after_costs": -0.359,
+     "profit_factor": 0.51,
+     "max_drawdown_r": 206.95,
+     "by_coin": {
+      "BMT": {
+       "n": 16,
+       "wins": 3,
+       "net_r_after_costs": -11.678,
+       "win_rate": 18.8
+      },
+      "ALGO": {
+       "n": 16,
+       "wins": 4,
+       "net_r_after_costs": -5.461,
+       "win_rate": 25.0
+      },
+      "HYPE": {
+       "n": 18,
+       "wins": 4,
+       "net_r_after_costs": -7.877,
+       "win_rate": 22.2
+      },
+      "LTC": {
+       "n": 26,
+       "wins": 10,
+       "net_r_after_costs": -4.922,
+       "win_rate": 38.5
+      },
+      "MIRA": {
+       "n": 17,
+       "wins": 6,
+       "net_r_after_costs": -3.606,
+       "win_rate": 35.3
+      },
+      "AAVE": {
+       "n": 21,
+       "wins": 6,
+       "net_r_after_costs": -10.579,
+       "win_rate": 28.6
+      },
+      "ZEC": {
+       "n": 14,
+       "wins": 5,
+       "net_r_after_costs": -2.793,
+       "win_rate": 35.7
+      },
+      "PEPE": {
+       "n": 13,
+       "wins": 3,
+       "net_r_after_costs": -4.163,
+       "win_rate": 23.1
+      },
+      "SUI": {
+       "n": 17,
+       "wins": 4,
+       "net_r_after_costs": -10.16,
+       "win_rate": 23.5
+      },
+      "SOXLB": {
+       "n": 13,
+       "wins": 4,
+       "net_r_after_costs": -5.096,
+       "win_rate": 30.8
+      },
+      "SOXSB": {
+       "n": 16,
+       "wins": 6,
+       "net_r_after_costs": -0.99,
+       "win_rate": 37.5
+      },
+      "NEAR": {
+       "n": 13,
+       "wins": 3,
+       "net_r_after_costs": -5.667,
+       "win_rate": 23.1
+      },
+      "BNB": {
+       "n": 21,
+       "wins": 5,
+       "net_r_after_costs": -12.644,
+       "win_rate": 23.8
+      },
+      "WLD": {
+       "n": 22,
+       "wins": 6,
+       "net_r_after_costs": -9.517,
+       "win_rate": 27.3
+      },
+      "TAO": {
+       "n": 19,
+       "wins": 6,
+       "net_r_after_costs": -7.232,
+       "win_rate": 31.6
+      },
+      "AVAX": {
+       "n": 21,
+       "wins": 7,
+       "net_r_after_costs": -7.269,
+       "win_rate": 33.3
+      },
+      "MSTRB": {
+       "n": 24,
+       "wins": 6,
+       "net_r_after_costs": -10.906,
+       "win_rate": 25.0
+      },
+      "SOL": {
+       "n": 19,
+       "wins": 3,
+       "net_r_after_costs": -16.327,
+       "win_rate": 15.8
+      },
+      "PUMP": {
+       "n": 19,
+       "wins": 6,
+       "net_r_after_costs": -3.866,
+       "win_rate": 31.6
+      },
+      "BTC": {
+       "n": 15,
+       "wins": 2,
+       "net_r_after_costs": -10.675,
+       "win_rate": 13.3
+      },
+      "LINK": {
+       "n": 20,
+       "wins": 8,
+       "net_r_after_costs": -3.943,
+       "win_rate": 40.0
+      },
+      "NVDAB": {
+       "n": 15,
+       "wins": 4,
+       "net_r_after_costs": -7.151,
+       "win_rate": 26.7
+      },
+      "ADA": {
+       "n": 18,
+       "wins": 7,
+       "net_r_after_costs": -1.565,
+       "win_rate": 38.9
+      },
+      "ETH": {
+       "n": 18,
+       "wins": 1,
+       "net_r_after_costs": -19.099,
+       "win_rate": 5.6
+      },
+      "XAUT": {
+       "n": 7,
+       "wins": 6,
+       "net_r_after_costs": 5.948,
+       "win_rate": 85.7
+      },
+      "UNI": {
+       "n": 19,
+       "wins": 10,
+       "net_r_after_costs": 4.77,
+       "win_rate": 52.6
+      },
+      "XRP": {
+       "n": 11,
+       "wins": 4,
+       "net_r_after_costs": -3.615,
+       "win_rate": 36.4
+      },
+      "ONDO": {
+       "n": 12,
+       "wins": 4,
+       "net_r_after_costs": -0.633,
+       "win_rate": 33.3
+      },
+      "MEME": {
+       "n": 9,
+       "wins": 4,
+       "net_r_after_costs": -0.073,
+       "win_rate": 44.4
+      },
+      "STRK": {
+       "n": 12,
+       "wins": 3,
+       "net_r_after_costs": -3.97,
+       "win_rate": 25.0
+      },
+      "INIT": {
+       "n": 2,
+       "wins": 0,
+       "net_r_after_costs": -2.268,
+       "win_rate": 0.0
+      },
+      "HOME": {
+       "n": 10,
+       "wins": 4,
+       "net_r_after_costs": -0.501,
+       "win_rate": 40.0
+      },
+      "DOGE": {
+       "n": 18,
+       "wins": 6,
+       "net_r_after_costs": -5.219,
+       "win_rate": 33.3
+      },
+      "SNDKB": {
+       "n": 13,
+       "wins": 5,
+       "net_r_after_costs": -4.347,
+       "win_rate": 38.5
+      },
+      "ENA": {
+       "n": 17,
+       "wins": 4,
+       "net_r_after_costs": -8.139,
+       "win_rate": 23.5
+      },
+      "MUB": {
+       "n": 12,
+       "wins": 4,
+       "net_r_after_costs": -3.823,
+       "win_rate": 33.3
+      },
+      "TRX": {
+       "n": 3,
+       "wins": 1,
+       "net_r_after_costs": -1.891,
+       "win_rate": 33.3
+      }
+     },
+     "by_condition": {
+      "SHORT": {
+       "n": 345,
+       "wins": 102,
+       "net_r_after_costs": -131.424,
+       "win_rate": 29.6
+      },
+      "LONG": {
+       "n": 231,
+       "wins": 72,
+       "net_r_after_costs": -75.528,
+       "win_rate": 31.2
+      }
+     }
+    }
+   },
+   "RR2 +BE": {
+    "in_sample": {
+     "total": 1088,
+     "wins": 281,
+     "losses": 559,
+     "breakeven": 248,
+     "win_rate": 25.8,
+     "win_rate_excl_be": 33.5,
+     "avg_planned_rr": 2.0,
+     "avg_win_r": 2.0,
+     "net_r_gross": 3.0,
+     "net_r_after_costs": -234.61,
+     "avg_r_after_costs": -0.216,
+     "profit_factor": 0.68,
+     "max_drawdown_r": 242.74,
+     "by_coin": {
+      "ENA": {
+       "n": 29,
+       "wins": 9,
+       "net_r_after_costs": 1.802,
+       "win_rate": 31.0
+      },
+      "XRP": {
+       "n": 38,
+       "wins": 5,
+       "net_r_after_costs": -23.16,
+       "win_rate": 13.2
+      },
+      "MUB": {
+       "n": 34,
+       "wins": 8,
+       "net_r_after_costs": -10.245,
+       "win_rate": 23.5
+      },
+      "AAVE": {
+       "n": 37,
+       "wins": 7,
+       "net_r_after_costs": -14.506,
+       "win_rate": 18.9
+      },
+      "PEPE": {
+       "n": 18,
+       "wins": 4,
+       "net_r_after_costs": -5.145,
+       "win_rate": 22.2
+      },
+      "ZEC": {
+       "n": 32,
+       "wins": 8,
+       "net_r_after_costs": -1.206,
+       "win_rate": 25.0
+      },
+      "SOXLB": {
+       "n": 33,
+       "wins": 11,
+       "net_r_after_costs": 2.178,
+       "win_rate": 33.3
+      },
+      "NEAR": {
+       "n": 39,
+       "wins": 8,
+       "net_r_after_costs": -12.088,
+       "win_rate": 20.5
+      },
+      "SOXSB": {
+       "n": 37,
+       "wins": 14,
+       "net_r_after_costs": 4.55,
+       "win_rate": 37.8
+      },
+      "ADA": {
+       "n": 31,
+       "wins": 6,
+       "net_r_after_costs": -7.9,
+       "win_rate": 19.4
+      },
+      "ALGO": {
+       "n": 33,
+       "wins": 9,
+       "net_r_after_costs": -8.728,
+       "win_rate": 27.3
+      },
+      "SUI": {
+       "n": 36,
+       "wins": 9,
+       "net_r_after_costs": -8.816,
+       "win_rate": 25.0
+      },
+      "TAO": {
+       "n": 33,
+       "wins": 8,
+       "net_r_after_costs": -8.851,
+       "win_rate": 24.2
+      },
+      "AVAX": {
+       "n": 35,
+       "wins": 8,
+       "net_r_after_costs": -15.217,
+       "win_rate": 22.9
+      },
+      "SOL": {
+       "n": 26,
+       "wins": 7,
+       "net_r_after_costs": -5.9,
+       "win_rate": 26.9
+      },
+      "DOGE": {
+       "n": 27,
+       "wins": 5,
+       "net_r_after_costs": -10.335,
+       "win_rate": 18.5
+      },
+      "PUMP": {
+       "n": 30,
+       "wins": 9,
+       "net_r_after_costs": 0.233,
+       "win_rate": 30.0
+      },
+      "HOME": {
+       "n": 31,
+       "wins": 4,
+       "net_r_after_costs": -18.501,
+       "win_rate": 12.9
+      },
+      "HYPE": {
+       "n": 28,
+       "wins": 8,
+       "net_r_after_costs": -4.916,
+       "win_rate": 28.6
+      },
+      "ONDO": {
+       "n": 34,
+       "wins": 9,
+       "net_r_after_costs": -8.315,
+       "win_rate": 26.5
+      },
+      "SNDKB": {
+       "n": 37,
+       "wins": 8,
+       "net_r_after_costs": -9.276,
+       "win_rate": 21.6
+      },
+      "BNB": {
+       "n": 25,
+       "wins": 7,
+       "net_r_after_costs": -7.331,
+       "win_rate": 28.0
+      },
+      "XAUT": {
+       "n": 16,
+       "wins": 8,
+       "net_r_after_costs": 2.755,
+       "win_rate": 50.0
+      },
+      "INIT": {
+       "n": 16,
+       "wins": 3,
+       "net_r_after_costs": -3.807,
+       "win_rate": 18.8
+      },
+      "STRK": {
+       "n": 30,
+       "wins": 13,
+       "net_r_after_costs": 9.457,
+       "win_rate": 43.3
+      },
+      "LINK": {
+       "n": 32,
+       "wins": 6,
+       "net_r_after_costs": -13.806,
+       "win_rate": 18.8
+      },
+      "ETH": {
+       "n": 25,
+       "wins": 6,
+       "net_r_after_costs": -7.768,
+       "win_rate": 24.0
+      },
+      "WLD": {
+       "n": 36,
+       "wins": 13,
+       "net_r_after_costs": 0.528,
+       "win_rate": 36.1
+      },
+      "UNI": {
+       "n": 34,
+       "wins": 9,
+       "net_r_after_costs": -8.195,
+       "win_rate": 26.5
+      },
+      "NVDAB": {
+       "n": 27,
+       "wins": 4,
+       "net_r_after_costs": -12.825,
+       "win_rate": 14.8
+      },
+      "LTC": {
+       "n": 33,
+       "wins": 8,
+       "net_r_after_costs": -9.718,
+       "win_rate": 24.2
+      },
+      "BTC": {
+       "n": 18,
+       "wins": 5,
+       "net_r_after_costs": -4.122,
+       "win_rate": 27.8
+      },
+      "MIRA": {
+       "n": 31,
+       "wins": 7,
+       "net_r_after_costs": -7.226,
+       "win_rate": 22.6
+      },
+      "MSTRB": {
+       "n": 27,
+       "wins": 8,
+       "net_r_after_costs": -5.342,
+       "win_rate": 29.6
+      },
+      "MEME": {
+       "n": 20,
+       "wins": 8,
+       "net_r_after_costs": 5.673,
+       "win_rate": 40.0
+      },
+      "TRX": {
+       "n": 16,
+       "wins": 5,
+       "net_r_after_costs": -6.479,
+       "win_rate": 31.2
+      },
+      "BMT": {
+       "n": 24,
+       "wins": 7,
+       "net_r_after_costs": -2.054,
+       "win_rate": 29.2
+      }
+     },
+     "by_condition": {
+      "SHORT": {
+       "n": 900,
+       "wins": 250,
+       "net_r_after_costs": -158.508,
+       "win_rate": 27.8
+      },
+      "LONG": {
+       "n": 188,
+       "wins": 31,
+       "net_r_after_costs": -76.111,
+       "win_rate": 16.5
+      }
+     }
+    },
+    "out_of_sample": {
+     "total": 576,
+     "wins": 135,
+     "losses": 332,
+     "breakeven": 109,
+     "win_rate": 23.4,
+     "win_rate_excl_be": 28.9,
+     "avg_planned_rr": 2.0,
+     "avg_win_r": 2.0,
+     "net_r_gross": -62.0,
+     "net_r_after_costs": -197.95,
+     "avg_r_after_costs": -0.344,
+     "profit_factor": 0.54,
+     "max_drawdown_r": 197.95,
+     "by_coin": {
+      "BMT": {
+       "n": 16,
+       "wins": 3,
+       "net_r_after_costs": -10.178,
+       "win_rate": 18.8
+      },
+      "ALGO": {
+       "n": 16,
+       "wins": 3,
+       "net_r_after_costs": -5.461,
+       "win_rate": 18.8
+      },
+      "HYPE": {
+       "n": 18,
+       "wins": 3,
+       "net_r_after_costs": -7.877,
+       "win_rate": 16.7
+      },
+      "LTC": {
+       "n": 26,
+       "wins": 9,
+       "net_r_after_costs": -1.922,
+       "win_rate": 34.6
+      },
+      "MIRA": {
+       "n": 17,
+       "wins": 6,
+       "net_r_after_costs": -0.606,
+       "win_rate": 35.3
+      },
+      "AAVE": {
+       "n": 21,
+       "wins": 4,
+       "net_r_after_costs": -11.579,
+       "win_rate": 19.0
+      },
+      "ZEC": {
+       "n": 14,
+       "wins": 4,
+       "net_r_after_costs": -2.293,
+       "win_rate": 28.6
+      },
+      "PEPE": {
+       "n": 13,
+       "wins": 2,
+       "net_r_after_costs": -4.663,
+       "win_rate": 15.4
+      },
+      "SUI": {
+       "n": 17,
+       "wins": 3,
+       "net_r_after_costs": -10.16,
+       "win_rate": 17.6
+      },
+      "SOXLB": {
+       "n": 13,
+       "wins": 1,
+       "net_r_after_costs": -9.095,
+       "win_rate": 7.7
+      },
+      "SOXSB": {
+       "n": 16,
+       "wins": 4,
+       "net_r_after_costs": -1.99,
+       "win_rate": 25.0
+      },
+      "NEAR": {
+       "n": 13,
+       "wins": 3,
+       "net_r_after_costs": -4.167,
+       "win_rate": 23.1
+      },
+      "AVAX": {
+       "n": 21,
+       "wins": 4,
+       "net_r_after_costs": -9.769,
+       "win_rate": 19.0
+      },
+      "MSTRB": {
+       "n": 24,
+       "wins": 6,
+       "net_r_after_costs": -7.905,
+       "win_rate": 25.0
+      },
+      "WLD": {
+       "n": 22,
+       "wins": 5,
+       "net_r_after_costs": -8.517,
+       "win_rate": 22.7
+      },
+      "TAO": {
+       "n": 19,
+       "wins": 2,
+       "net_r_after_costs": -12.233,
+       "win_rate": 10.5
+      },
+      "BNB": {
+       "n": 21,
+       "wins": 4,
+       "net_r_after_costs": -12.144,
+       "win_rate": 19.0
+      },
+      "SOL": {
+       "n": 19,
+       "wins": 3,
+       "net_r_after_costs": -14.827,
+       "win_rate": 15.8
+      },
+      "PUMP": {
+       "n": 19,
+       "wins": 5,
+       "net_r_after_costs": -2.866,
+       "win_rate": 26.3
+      },
+      "BTC": {
+       "n": 15,
+       "wins": 1,
+       "net_r_after_costs": -11.675,
+       "win_rate": 6.7
+      },
+      "LINK": {
+       "n": 20,
+       "wins": 7,
+       "net_r_after_costs": -1.943,
+       "win_rate": 35.0
+      },
+      "NVDAB": {
+       "n": 15,
+       "wins": 3,
+       "net_r_after_costs": -7.151,
+       "win_rate": 20.0
+      },
+      "ADA": {
+       "n": 18,
+       "wins": 5,
+       "net_r_after_costs": -2.065,
+       "win_rate": 27.8
+      },
+      "ETH": {
+       "n": 18,
+       "wins": 1,
+       "net_r_after_costs": -18.599,
+       "win_rate": 5.6
+      },
+      "UNI": {
+       "n": 19,
+       "wins": 10,
+       "net_r_after_costs": 9.769,
+       "win_rate": 52.6
+      },
+      "XAUT": {
+       "n": 7,
+       "wins": 4,
+       "net_r_after_costs": 4.949,
+       "win_rate": 57.1
+      },
+      "XRP": {
+       "n": 11,
+       "wins": 3,
+       "net_r_after_costs": -3.614,
+       "win_rate": 27.3
+      },
+      "ONDO": {
+       "n": 12,
+       "wins": 3,
+       "net_r_after_costs": -0.633,
+       "win_rate": 25.0
+      },
+      "STRK": {
+       "n": 12,
+       "wins": 1,
+       "net_r_after_costs": -6.47,
+       "win_rate": 8.3
+      },
+      "MEME": {
+       "n": 9,
+       "wins": 4,
+       "net_r_after_costs": 1.927,
+       "win_rate": 44.4
+      },
+      "INIT": {
+       "n": 2,
+       "wins": 0,
+       "net_r_after_costs": -2.268,
+       "win_rate": 0.0
+      },
+      "HOME": {
+       "n": 10,
+       "wins": 4,
+       "net_r_after_costs": 1.5,
+       "win_rate": 40.0
+      },
+      "DOGE": {
+       "n": 18,
+       "wins": 5,
+       "net_r_after_costs": -4.219,
+       "win_rate": 27.8
+      },
+      "SNDKB": {
+       "n": 13,
+       "wins": 2,
+       "net_r_after_costs": -7.849,
+       "win_rate": 15.4
+      },
+      "ENA": {
+       "n": 17,
+       "wins": 4,
+       "net_r_after_costs": -6.14,
+       "win_rate": 23.5
+      },
+      "MUB": {
+       "n": 12,
+       "wins": 3,
+       "net_r_after_costs": -3.823,
+       "win_rate": 25.0
+      },
+      "TRX": {
+       "n": 3,
+       "wins": 1,
+       "net_r_after_costs": -1.391,
+       "win_rate": 33.3
+      }
+     },
+     "by_condition": {
+      "SHORT": {
+       "n": 345,
+       "wins": 82,
+       "net_r_after_costs": -120.421,
+       "win_rate": 23.8
+      },
+      "LONG": {
+       "n": 231,
+       "wins": 53,
+       "net_r_after_costs": -77.533,
+       "win_rate": 22.9
+      }
+     }
+    }
+   },
+   "RR3 +BE": {
+    "in_sample": {
+     "total": 1088,
+     "wins": 205,
+     "losses": 559,
+     "breakeven": 324,
+     "win_rate": 18.8,
+     "win_rate_excl_be": 26.8,
+     "avg_planned_rr": 3.0,
+     "avg_win_r": 3.0,
+     "net_r_gross": 56.0,
+     "net_r_after_costs": -181.61,
+     "avg_r_after_costs": -0.167,
+     "profit_factor": 0.76,
+     "max_drawdown_r": 251.84,
+     "by_coin": {
+      "ENA": {
+       "n": 29,
+       "wins": 7,
+       "net_r_after_costs": 4.804,
+       "win_rate": 24.1
+      },
+      "XRP": {
+       "n": 38,
+       "wins": 3,
+       "net_r_after_costs": -24.159,
+       "win_rate": 7.9
+      },
+      "MUB": {
+       "n": 34,
+       "wins": 5,
+       "net_r_after_costs": -11.245,
+       "win_rate": 14.7
+      },
+      "AAVE": {
+       "n": 37,
+       "wins": 5,
+       "net_r_after_costs": -13.506,
+       "win_rate": 13.5
+      },
+      "PEPE": {
+       "n": 18,
+       "wins": 3,
+       "net_r_after_costs": -4.145,
+       "win_rate": 16.7
+      },
+      "ZEC": {
+       "n": 32,
+       "wins": 8,
+       "net_r_after_costs": 6.793,
+       "win_rate": 25.0
+      },
+      "SOXLB": {
+       "n": 33,
+       "wins": 7,
+       "net_r_after_costs": 1.175,
+       "win_rate": 21.2
+      },
+      "NEAR": {
+       "n": 39,
+       "wins": 6,
+       "net_r_after_costs": -10.088,
+       "win_rate": 15.4
+      },
+      "SOXSB": {
+       "n": 37,
+       "wins": 9,
+       "net_r_after_costs": 3.549,
+       "win_rate": 24.3
+      },
+      "ADA": {
+       "n": 31,
+       "wins": 5,
+       "net_r_after_costs": -4.899,
+       "win_rate": 16.1
+      },
+      "SUI": {
+       "n": 36,
+       "wins": 6,
+       "net_r_after_costs": -8.816,
+       "win_rate": 16.7
+      },
+      "TAO": {
+       "n": 33,
+       "wins": 6,
+       "net_r_after_costs": -6.851,
+       "win_rate": 18.2
+      },
+      "AVAX": {
+       "n": 35,
+       "wins": 6,
+       "net_r_after_costs": -13.217,
+       "win_rate": 17.1
+      },
+      "SOL": {
+       "n": 26,
+       "wins": 7,
+       "net_r_after_costs": 1.099,
+       "win_rate": 26.9
+      },
+      "DOGE": {
+       "n": 27,
+       "wins": 5,
+       "net_r_after_costs": -5.334,
+       "win_rate": 18.5
+      },
+      "ALGO": {
+       "n": 33,
+       "wins": 8,
+       "net_r_after_costs": -2.728,
+       "win_rate": 24.2
+      },
+      "PUMP": {
+       "n": 30,
+       "wins": 7,
+       "net_r_after_costs": 3.234,
+       "win_rate": 23.3
+      },
+      "HOME": {
+       "n": 31,
+       "wins": 2,
+       "net_r_after_costs": -20.501,
+       "win_rate": 6.5
+      },
+      "HYPE": {
+       "n": 28,
+       "wins": 6,
+       "net_r_after_costs": -2.916,
+       "win_rate": 21.4
+      },
+      "SNDKB": {
+       "n": 37,
+       "wins": 7,
+       "net_r_after_costs": -4.276,
+       "win_rate": 18.9
+      },
+      "ONDO": {
+       "n": 34,
+       "wins": 7,
+       "net_r_after_costs": -5.316,
+       "win_rate": 20.6
+      },
+      "BNB": {
+       "n": 25,
+       "wins": 5,
+       "net_r_after_costs": -6.331,
+       "win_rate": 20.0
+      },
+      "XAUT": {
+       "n": 16,
+       "wins": 5,
+       "net_r_after_costs": 1.755,
+       "win_rate": 31.2
+      },
+      "INIT": {
+       "n": 16,
+       "wins": 2,
+       "net_r_after_costs": -3.807,
+       "win_rate": 12.5
+      },
+      "STRK": {
+       "n": 30,
+       "wins": 10,
+       "net_r_after_costs": 13.458,
+       "win_rate": 33.3
+      },
+      "LINK": {
+       "n": 32,
+       "wins": 5,
+       "net_r_after_costs": -10.806,
+       "win_rate": 15.6
+      },
+      "ETH": {
+       "n": 25,
+       "wins": 6,
+       "net_r_after_costs": -1.768,
+       "win_rate": 24.0
+      },
+      "WLD": {
+       "n": 36,
+       "wins": 7,
+       "net_r_after_costs": -4.472,
+       "win_rate": 19.4
+      },
+      "UNI": {
+       "n": 34,
+       "wins": 5,
+       "net_r_after_costs": -11.195,
+       "win_rate": 14.7
+      },
+      "NVDAB": {
+       "n": 27,
+       "wins": 2,
+       "net_r_after_costs": -14.825,
+       "win_rate": 7.4
+      },
+      "LTC": {
+       "n": 33,
+       "wins": 5,
+       "net_r_after_costs": -10.718,
+       "win_rate": 15.2
+      },
+      "MIRA": {
+       "n": 31,
+       "wins": 4,
+       "net_r_after_costs": -9.226,
+       "win_rate": 12.9
+      },
+      "MSTRB": {
+       "n": 27,
+       "wins": 5,
+       "net_r_after_costs": -6.343,
+       "win_rate": 18.5
+      },
+      "BTC": {
+       "n": 18,
+       "wins": 4,
+       "net_r_after_costs": -2.122,
+       "win_rate": 22.2
+      },
+      "MEME": {
+       "n": 20,
+       "wins": 4,
+       "net_r_after_costs": 1.673,
+       "win_rate": 20.0
+      },
+      "TRX": {
+       "n": 16,
+       "wins": 5,
+       "net_r_after_costs": -1.479,
+       "win_rate": 31.2
+      },
+      "BMT": {
+       "n": 24,
+       "wins": 6,
+       "net_r_after_costs": 1.947,
+       "win_rate": 25.0
+      }
+     },
+     "by_condition": {
+      "SHORT": {
+       "n": 900,
+       "wins": 190,
+       "net_r_after_costs": -88.505,
+       "win_rate": 21.1
+      },
+      "LONG": {
+       "n": 188,
+       "wins": 15,
+       "net_r_after_costs": -93.107,
+       "win_rate": 8.0
+      }
+     }
+    },
+    "out_of_sample": {
+     "total": 575,
+     "wins": 94,
+     "losses": 332,
+     "breakeven": 149,
+     "win_rate": 16.3,
+     "win_rate_excl_be": 22.1,
+     "avg_planned_rr": 3.0,
+     "avg_win_r": 3.0,
+     "net_r_gross": -50.0,
+     "net_r_after_costs": -185.86,
+     "avg_r_after_costs": -0.323,
+     "profit_factor": 0.58,
+     "max_drawdown_r": 186.91,
+     "by_coin": {
+      "BMT": {
+       "n": 16,
+       "wins": 2,
+       "net_r_after_costs": -10.178,
+       "win_rate": 12.5
+      },
+      "ALGO": {
+       "n": 16,
+       "wins": 3,
+       "net_r_after_costs": -2.461,
+       "win_rate": 18.8
+      },
+      "HYPE": {
+       "n": 18,
+       "wins": 3,
+       "net_r_after_costs": -4.877,
+       "win_rate": 16.7
+      },
+      "LTC": {
+       "n": 26,
+       "wins": 6,
+       "net_r_after_costs": -1.922,
+       "win_rate": 23.1
+      },
+      "MIRA": {
+       "n": 17,
+       "wins": 2,
+       "net_r_after_costs": -6.607,
+       "win_rate": 11.8
+      },
+      "AAVE": {
+       "n": 21,
+       "wins": 4,
+       "net_r_after_costs": -7.579,
+       "win_rate": 19.0
+      },
+      "ZEC": {
+       "n": 14,
+       "wins": 3,
+       "net_r_after_costs": -1.293,
+       "win_rate": 21.4
+      },
+      "PEPE": {
+       "n": 13,
+       "wins": 1,
+       "net_r_after_costs": -5.663,
+       "win_rate": 7.7
+      },
+      "SUI": {
+       "n": 17,
+       "wins": 3,
+       "net_r_after_costs": -7.16,
+       "win_rate": 17.6
+      },
+      "SOXLB": {
+       "n": 13,
+       "wins": 1,
+       "net_r_after_costs": -8.095,
+       "win_rate": 7.7
+      },
+      "SOXSB": {
+       "n": 16,
+       "wins": 3,
+       "net_r_after_costs": -0.99,
+       "win_rate": 18.8
+      },
+      "NEAR": {
+       "n": 13,
+       "wins": 3,
+       "net_r_after_costs": -1.166,
+       "win_rate": 23.1
+      },
+      "MSTRB": {
+       "n": 24,
+       "wins": 6,
+       "net_r_after_costs": -1.906,
+       "win_rate": 25.0
+      },
+      "TAO": {
+       "n": 19,
+       "wins": 0,
+       "net_r_after_costs": -16.233,
+       "win_rate": 0.0
+      },
+      "AVAX": {
+       "n": 21,
+       "wins": 1,
+       "net_r_after_costs": -14.768,
+       "win_rate": 4.8
+      },
+      "BNB": {
+       "n": 21,
+       "wins": 2,
+       "net_r_after_costs": -14.145,
+       "win_rate": 9.5
+      },
+      "SOL": {
+       "n": 19,
+       "wins": 2,
+       "net_r_after_costs": -14.827,
+       "win_rate": 10.5
+      },
+      "WLD": {
+       "n": 22,
+       "wins": 2,
+       "net_r_after_costs": -12.516,
+       "win_rate": 9.1
+      },
+      "PUMP": {
+       "n": 19,
+       "wins": 3,
+       "net_r_after_costs": -3.866,
+       "win_rate": 15.8
+      },
+      "BTC": {
+       "n": 15,
+       "wins": 1,
+       "net_r_after_costs": -10.674,
+       "win_rate": 6.7
+      },
+      "LINK": {
+       "n": 20,
+       "wins": 6,
+       "net_r_after_costs": 2.057,
+       "win_rate": 30.0
+      },
+      "NVDAB": {
+       "n": 15,
+       "wins": 3,
+       "net_r_after_costs": -4.151,
+       "win_rate": 20.0
+      },
+      "ADA": {
+       "n": 18,
+       "wins": 5,
+       "net_r_after_costs": 2.934,
+       "win_rate": 27.8
+      },
+      "ETH": {
+       "n": 18,
+       "wins": 1,
+       "net_r_after_costs": -17.599,
+       "win_rate": 5.6
+      },
+      "XAUT": {
+       "n": 7,
+       "wins": 4,
+       "net_r_after_costs": 8.949,
+       "win_rate": 57.1
+      },
+      "UNI": {
+       "n": 19,
+       "wins": 6,
+       "net_r_after_costs": 7.77,
+       "win_rate": 31.6
+      },
+      "XRP": {
+       "n": 11,
+       "wins": 0,
+       "net_r_after_costs": -9.615,
+       "win_rate": 0.0
+      },
+      "ONDO": {
+       "n": 12,
+       "wins": 3,
+       "net_r_after_costs": 2.367,
+       "win_rate": 25.0
+      },
+      "STRK": {
+       "n": 12,
+       "wins": 0,
+       "net_r_after_costs": -8.47,
+       "win_rate": 0.0
+      },
+      "MEME": {
+       "n": 9,
+       "wins": 3,
+       "net_r_after_costs": 2.927,
+       "win_rate": 33.3
+      },
+      "INIT": {
+       "n": 2,
+       "wins": 0,
+       "net_r_after_costs": -2.268,
+       "win_rate": 0.0
+      },
+      "HOME": {
+       "n": 10,
+       "wins": 4,
+       "net_r_after_costs": 5.5,
+       "win_rate": 40.0
+      },
+      "DOGE": {
+       "n": 18,
+       "wins": 3,
+       "net_r_after_costs": -5.219,
+       "win_rate": 16.7
+      },
+      "SNDKB": {
+       "n": 13,
+       "wins": 1,
+       "net_r_after_costs": -8.849,
+       "win_rate": 7.7
+      },
+      "ENA": {
+       "n": 17,
+       "wins": 3,
+       "net_r_after_costs": -5.14,
+       "win_rate": 17.6
+      },
+      "MUB": {
+       "n": 11,
+       "wins": 1,
+       "net_r_after_costs": -6.734,
+       "win_rate": 9.1
+      },
+      "TRX": {
+       "n": 3,
+       "wins": 0,
+       "net_r_after_costs": -3.391,
+       "win_rate": 0.0
+      }
+     },
+     "by_condition": {
+      "SHORT": {
+       "n": 345,
+       "wins": 57,
+       "net_r_after_costs": -113.422,
+       "win_rate": 16.5
+      },
+      "LONG": {
+       "n": 230,
+       "wins": 37,
+       "net_r_after_costs": -72.437,
+       "win_rate": 16.1
+      }
+     }
+    }
+   }
+  }
+ }
+}
